@@ -3,20 +3,13 @@ import pandas as pd
 import plotly.express as px
 
 
-# --------------------------------------------------
 # page configuration
-# --------------------------------------------------
-
 st.set_page_config(
     page_title="Restaurant Performance Dashboard",
     layout="wide"
 )
 
-
-# --------------------------------------------------
 # load data
-# --------------------------------------------------
-
 @st.cache_data
 def load_data():
 
@@ -27,22 +20,15 @@ def load_data():
 
     return df
 
-
 df = load_data()
 
 
-# --------------------------------------------------
 # title
-# --------------------------------------------------
-
 st.title("Restaurant Performance Dashboard")
 st.markdown("### Restaurant Performance Analysis")
 
 
-# --------------------------------------------------
 # sidebar filters
-# --------------------------------------------------
-
 st.sidebar.header("Filters")
 
 # date filter
@@ -107,9 +93,7 @@ filtered_df = filtered_df[
 ]
 
 
-# --------------------------------------------------
 # calculate KPIs
-# --------------------------------------------------
 
 total_revenue = filtered_df["Total Revenue (USD)"].sum()
 
@@ -159,10 +143,7 @@ else:
     top_region = "N/A"
 
 
-# --------------------------------------------------
 # KPI cards
-# --------------------------------------------------
-
 col1, col2, col3, col4 = st.columns(4)
 
 with col1:
@@ -227,11 +208,7 @@ with col8:
 
 st.divider()
 
-
-# --------------------------------------------------
 # row 1 - revenue analysis
-# --------------------------------------------------
-
 st.subheader("Revenue Analysis")
 
 col1, col2 = st.columns(2)
@@ -295,10 +272,7 @@ with col2:
     )
 
 
-# --------------------------------------------------
 # row 2 - customers and satisfaction
-# --------------------------------------------------
-
 st.subheader("Customer Analysis")
 
 col1, col2 = st.columns(2)
@@ -363,10 +337,7 @@ with col2:
     )
 
 
-# --------------------------------------------------
 # row 3 - food cost and regional satisfaction
-# --------------------------------------------------
-
 st.subheader("Operational Analysis")
 
 col1, col2 = st.columns(2)
@@ -433,10 +404,7 @@ with col2:
     )
 
 
-# --------------------------------------------------
 # row 4 - top dishes
-# --------------------------------------------------
-
 st.subheader("Top Performing Dishes")
 
 top_dishes = (
@@ -469,10 +437,7 @@ st.plotly_chart(
 )
 
 
-# --------------------------------------------------
 # monthly revenue trend
-# --------------------------------------------------
-
 st.subheader("Monthly Revenue Trend")
 
 monthly_revenue = (
@@ -502,10 +467,7 @@ st.plotly_chart(
 )
 
 
-# --------------------------------------------------
 # key insights
-# --------------------------------------------------
-
 st.subheader(" Key Insights")
 
 if len(filtered_df) > 0:
@@ -559,10 +521,8 @@ else:
     st.warning("No data available for the selected filters.")
 
 
-# --------------------------------------------------
-# data table
-# --------------------------------------------------
 
+# data table
 with st.expander("View Filtered Dataset"):
 
     st.dataframe(
