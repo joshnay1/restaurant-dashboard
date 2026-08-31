@@ -1,0 +1,1000 @@
+Date,Dish,Category,Region,Customers Served,Avg Spend per Customer (USD),Total Revenue (USD),Food Cost Percentage (%),Customer Satisfaction,Satisfaction flag
+4/12/2024,Risotto,Fine Dining,North America,455,95.32,43370.6,49.28,4.2,1
+4/13/2024,Roast Beef,Buffet,South America,141,19.82,2794.62,22.32,4.7,1
+4/14/2024,Lobster,Fine Dining,Asia,379,72.27,27390.33,20.82,4.9,1
+4/15/2024,Burger,Fast Food,Africa,405,22.27,9019.35,27.34,3.6,0
+4/16/2024,Tacos,Fast Food,Europe,272,46.03,12520.16,31.65,4.2,1
+4/17/2024,Risotto,Fine Dining,Europe,495,97.51,48267.45,29.31,3.2,0
+4/18/2024,Roast Beef,Buffet,Asia,383,53.85,20624.55,43.7,3.1,0
+4/19/2024,Roast Beef,Buffet,Europe,154,21.2,3264.8,22.6,4.9,1
+4/20/2024,Tacos,Fast Food,Asia,33,81.8,2699.4,32.18,3.2,0
+4/21/2024,Tacos,Fast Food,North America,111,46.81,5195.91,24.88,4,0
+4/22/2024,Pizza,Fast Food,South America,225,42.15,9483.75,27.29,4.5,1
+4/23/2024,Pasta,Buffet,Asia,125,58.93,7366.25,21.25,4.7,1
+4/24/2024,Dessert Platter,Buffet,Europe,181,42.54,7699.74,57.07,4.5,1
+4/25/2024,Pizza,Fast Food,Asia,475,59.19,28115.25,40.83,4.9,1
+4/26/2024,Sandwich,Café,South America,227,76,17252,41.59,4.2,1
+4/27/2024,Fried Chicken,Fast Food,Europe,271,62.67,16983.57,31.04,3.6,0
+4/28/2024,Duck Confit,Fine Dining,South America,84,6.49,545.16,36.94,3.8,0
+4/29/2024,Duck Confit,Fine Dining,Asia,491,6.34,3112.94,27.95,4.4,1
+4/30/2024,Dessert Platter,Buffet,South America,398,12.03,4787.94,34.34,3.2,0
+5/1/2024,Roast Beef,Buffet,South America,220,64.21,14126.2,33.24,3.1,0
+5/2/2024,Coffee,Café,Africa,235,68.26,16041.1,43.65,3.5,0
+5/3/2024,Fried Chicken,Fast Food,North America,468,41.38,19365.84,58.87,4.7,1
+5/4/2024,Pizza,Fast Food,South America,237,27.42,6498.54,30.24,3.1,0
+5/5/2024,Pizza,Fast Food,South America,34,15.53,528.02,37.57,3.4,0
+5/6/2024,Tacos,Fast Food,Africa,250,50.16,12540,42.53,4.4,1
+5/7/2024,Coffee,Café,Asia,256,56.28,14407.68,28.12,4.9,1
+5/8/2024,Burger,Fast Food,North America,206,71,14626,55.22,4.2,1
+5/9/2024,Coffee,Café,Europe,460,15.02,6909.2,38.26,3.4,0
+5/10/2024,Steak,Fine Dining,Africa,305,88.91,27117.55,32.97,3.2,0
+5/11/2024,Sandwich,Café,Europe,209,15.45,3229.05,29.12,3.9,0
+5/12/2024,Fried Chicken,Fast Food,Europe,480,86.77,41649.6,20.28,4,0
+5/13/2024,Dessert Platter,Buffet,North America,337,26.1,8795.7,24.79,3.7,0
+5/14/2024,Risotto,Fine Dining,North America,393,25.78,10131.54,42.32,3.8,0
+5/15/2024,Tacos,Fast Food,North America,461,96.43,44454.23,30.07,4,0
+5/16/2024,Salad,Buffet,North America,120,32.06,3847.2,21.48,4.2,1
+5/17/2024,Fried Chicken,Fast Food,Africa,239,9.89,2363.71,31.15,4.8,1
+5/18/2024,Tacos,Fast Food,Europe,149,55.44,8260.56,37.91,4.1,1
+5/19/2024,Lobster,Fine Dining,Africa,343,12.68,4349.24,34.79,3.5,0
+5/20/2024,Steak,Fine Dining,South America,299,49.68,14854.32,59.34,3.8,0
+5/21/2024,Lobster,Fine Dining,Europe,163,84.35,13749.05,32.83,3.4,0
+5/22/2024,Fried Chicken,Fast Food,Europe,278,61.13,16994.14,47.1,3,0
+5/23/2024,Risotto,Fine Dining,North America,167,66.29,11070.43,26.97,4.4,1
+5/24/2024,Pastry,Café,Europe,58,93.99,5451.42,25.5,3.7,0
+5/25/2024,Pasta,Buffet,South America,434,88.35,38343.9,30.32,4.3,1
+5/26/2024,Pizza,Fast Food,Europe,131,57.74,7563.94,41.19,3.5,0
+5/27/2024,Coffee,Café,Europe,273,90.24,24635.52,56.02,4.3,1
+5/28/2024,Lobster,Fine Dining,Africa,252,38.17,9618.84,49.04,4.8,1
+5/29/2024,Smoothie,Café,North America,73,79.09,5773.57,45.68,3.2,0
+5/30/2024,Coffee,Café,South America,359,60.17,21601.03,34.89,4.9,1
+5/31/2024,Risotto,Fine Dining,North America,368,31.97,11764.96,32.21,4,0
+6/1/2024,Lobster,Fine Dining,South America,227,99.47,22579.69,27.04,3,0
+6/2/2024,Fried Chicken,Fast Food,North America,323,75.92,24522.16,45.99,4.7,1
+6/3/2024,Fried Chicken,Fast Food,South America,52,56.54,2940.08,40.35,4.3,1
+6/4/2024,Tacos,Fast Food,Europe,257,61.04,15687.28,59.16,4,0
+6/5/2024,Pasta,Buffet,Asia,302,46.27,13973.54,34,4.3,1
+6/6/2024,Dessert Platter,Buffet,Asia,323,31.67,10229.41,20.97,4.3,1
+6/7/2024,Pizza,Fast Food,North America,191,94.34,18018.94,58.16,4.8,1
+6/8/2024,Roast Beef,Buffet,Europe,399,6.47,2581.53,57.13,3.9,0
+6/9/2024,Pastry,Café,Asia,114,96.54,11005.56,54.12,3.6,0
+6/10/2024,Risotto,Fine Dining,Asia,275,51.1,14052.5,34.91,3.8,0
+6/11/2024,Risotto,Fine Dining,North America,77,93.35,7187.95,22.82,3.4,0
+6/12/2024,Burger,Fast Food,Asia,170,18.31,3112.7,40.73,4.8,1
+6/13/2024,Coffee,Café,North America,123,71.22,8760.06,48.1,3.7,0
+6/14/2024,Pastry,Café,South America,266,44.88,11938.08,30.25,4.2,1
+6/15/2024,Lobster,Fine Dining,Africa,410,52.64,21582.4,51.93,4.3,1
+6/16/2024,Tacos,Fast Food,South America,479,89.23,42741.17,21.1,4.2,1
+6/17/2024,Risotto,Fine Dining,South America,234,68.84,16108.56,33.13,3.3,0
+6/18/2024,Coffee,Café,Asia,144,84.7,12196.8,54.42,3.5,0
+6/19/2024,Tacos,Fast Food,Asia,345,33.81,11664.45,41.48,3.7,0
+6/20/2024,Coffee,Café,North America,72,30.8,2217.6,58.61,3.9,0
+6/21/2024,Sandwich,Café,South America,384,23.47,9012.48,36.45,4.4,1
+6/22/2024,Roast Beef,Buffet,North America,163,97.71,15926.73,40.65,3.6,0
+6/23/2024,Pasta,Buffet,Europe,139,30.73,4271.47,37.56,3.2,0
+6/24/2024,Pasta,Buffet,South America,493,96.45,47549.85,53.44,4.4,1
+6/25/2024,Smoothie,Café,Asia,77,91.95,7080.15,37.69,3.5,0
+6/26/2024,Duck Confit,Fine Dining,North America,67,22.37,1498.79,57.38,4.3,1
+6/27/2024,Burger,Fast Food,Africa,211,57.66,12166.26,44.47,3.8,0
+6/28/2024,Tacos,Fast Food,South America,173,38.82,6715.86,50.31,3,0
+6/29/2024,Dessert Platter,Buffet,Europe,88,13.94,1226.72,32.46,5,1
+6/30/2024,Pastry,Café,Africa,419,14.29,5987.51,39.66,3.9,0
+7/1/2024,Pizza,Fast Food,Asia,273,46.22,12618.06,35.94,4.2,1
+7/2/2024,Coffee,Café,North America,119,9.3,1106.7,34.98,4.3,1
+7/3/2024,Steak,Fine Dining,Africa,276,56.24,15522.24,47.36,4.2,1
+7/4/2024,Burger,Fast Food,North America,266,94.7,25190.2,54.69,4.3,1
+7/5/2024,Risotto,Fine Dining,South America,171,69.33,11855.43,42.93,3.3,0
+7/6/2024,Coffee,Café,North America,446,94.44,42120.24,35.44,4.9,1
+7/7/2024,Tacos,Fast Food,South America,62,23.6,1463.2,22.77,3.2,0
+7/8/2024,Coffee,Café,South America,261,69.89,18241.29,22.85,3.6,0
+7/9/2024,Salad,Buffet,Africa,437,29.77,13009.49,39.84,4.4,1
+7/10/2024,Smoothie,Café,Asia,94,88.36,8305.84,49.4,4.6,1
+7/11/2024,Duck Confit,Fine Dining,Europe,183,21.86,4000.38,50.02,4.6,1
+7/12/2024,Pizza,Fast Food,North America,118,44.2,5215.6,34.88,4.6,1
+7/13/2024,Lobster,Fine Dining,Europe,170,93.42,15881.4,54.34,3.9,0
+7/14/2024,Tacos,Fast Food,Asia,298,76.68,22850.64,24.12,4.8,1
+7/15/2024,Steak,Fine Dining,Africa,103,83.51,8601.53,32.8,4.8,1
+7/16/2024,Salad,Buffet,Africa,119,6.03,717.57,56.22,3.2,0
+7/17/2024,Salad,Buffet,North America,225,69.29,15590.25,39.3,4,0
+7/18/2024,Duck Confit,Fine Dining,North America,392,13.71,5374.32,44.1,4.1,1
+7/19/2024,Tacos,Fast Food,North America,170,79.22,13467.4,24.54,4.9,1
+7/20/2024,Coffee,Café,Africa,442,99.61,44027.62,22.23,4.5,1
+7/21/2024,Pizza,Fast Food,North America,254,72.05,18300.7,58.75,4.4,1
+7/22/2024,Roast Beef,Buffet,Europe,249,12.99,3234.51,48.04,3.1,0
+7/23/2024,Tacos,Fast Food,North America,141,18.93,2669.13,40.53,3.5,0
+7/24/2024,Smoothie,Café,Asia,384,40.21,15440.64,52.51,4.9,1
+7/25/2024,Burger,Fast Food,Asia,320,76.57,24502.4,35.05,3.2,0
+7/26/2024,Smoothie,Café,South America,201,71.98,14467.98,29.95,3.7,0
+7/27/2024,Pastry,Café,Europe,470,29.1,13677,36.21,4.1,1
+7/28/2024,Pizza,Fast Food,Africa,495,77.88,38550.6,52.91,4.5,1
+7/29/2024,Roast Beef,Buffet,Africa,209,43.02,8991.18,39.11,3.2,0
+7/30/2024,Dessert Platter,Buffet,Africa,153,81.2,12423.6,59.12,4.1,1
+7/31/2024,Lobster,Fine Dining,Asia,168,9.12,1532.16,56.99,4.8,1
+8/1/2024,Steak,Fine Dining,South America,246,71.06,17480.76,23.02,3.3,0
+8/2/2024,Roast Beef,Buffet,Asia,33,32.98,1088.34,59.83,4.4,1
+8/3/2024,Dessert Platter,Buffet,South America,163,75.02,12228.26,56.61,4.9,1
+8/4/2024,Pastry,Café,North America,475,42.48,20178,24.27,3.7,0
+8/5/2024,Risotto,Fine Dining,Europe,367,66.45,24387.15,35.53,3.5,0
+8/6/2024,Pizza,Fast Food,North America,239,39.23,9375.97,30.4,3.9,0
+8/7/2024,Salad,Buffet,Africa,220,34.41,7570.2,52.55,4.4,1
+8/8/2024,Pasta,Buffet,Europe,54,83.14,4489.56,57.99,4.5,1
+8/9/2024,Tacos,Fast Food,Asia,428,44.73,19144.44,57.31,4.7,1
+8/10/2024,Risotto,Fine Dining,Europe,24,7.5,180,35.06,4.6,1
+8/11/2024,Sandwich,Café,South America,258,19.29,4976.82,43.77,3.8,0
+8/12/2024,Smoothie,Café,Europe,334,85,28390,53.53,3.9,0
+8/13/2024,Fried Chicken,Fast Food,Europe,404,6.3,2545.2,23.01,4.4,1
+8/14/2024,Fried Chicken,Fast Food,Asia,370,76.24,28208.8,56.53,4.2,1
+8/15/2024,Pasta,Buffet,South America,184,76.92,14153.28,35.11,3.5,0
+8/16/2024,Pasta,Buffet,Europe,70,31.1,2177,28.29,4.8,1
+8/17/2024,Coffee,Café,Africa,53,39.03,2068.59,24.54,4.3,1
+8/18/2024,Duck Confit,Fine Dining,South America,457,78.37,35815.09,40.81,4.7,1
+8/19/2024,Smoothie,Café,Africa,255,58.29,14863.95,55.07,3.8,0
+8/20/2024,Steak,Fine Dining,Africa,274,7.73,2118.02,50.21,4.2,1
+8/21/2024,Tacos,Fast Food,Asia,94,25.23,2371.62,25.45,3,0
+8/22/2024,Roast Beef,Buffet,Africa,325,61.04,19838,35.69,3.9,0
+8/23/2024,Steak,Fine Dining,South America,268,53.83,14426.44,51.35,3.8,0
+8/24/2024,Coffee,Café,Europe,125,86.92,10865,57.98,3.3,0
+8/25/2024,Smoothie,Café,Africa,420,51.75,21735,30.33,3.9,0
+8/26/2024,Duck Confit,Fine Dining,North America,281,51.8,14555.8,33.15,4.3,1
+8/27/2024,Sandwich,Café,North America,478,12.21,5836.38,25.16,3.3,0
+8/28/2024,Coffee,Café,North America,478,18.19,8694.82,45.63,3.4,0
+8/29/2024,Fried Chicken,Fast Food,North America,300,90.19,27057,38.96,4.3,1
+8/30/2024,Risotto,Fine Dining,North America,141,26.27,3704.07,52.87,3.7,0
+8/31/2024,Fried Chicken,Fast Food,Europe,336,8.02,2694.72,41.95,4.1,1
+9/1/2024,Sandwich,Café,South America,365,89.95,32831.75,25.15,3.7,0
+9/2/2024,Lobster,Fine Dining,Asia,301,80.94,24362.94,45.12,3.2,0
+9/3/2024,Lobster,Fine Dining,Asia,126,92.48,11652.48,22.44,3.6,0
+9/4/2024,Tacos,Fast Food,North America,27,76.08,2054.16,27.38,3.4,0
+9/5/2024,Coffee,Café,Africa,75,51.03,3827.25,44.73,3.7,0
+9/6/2024,Steak,Fine Dining,South America,405,76.01,30784.05,21.47,3.5,0
+9/7/2024,Smoothie,Café,Europe,22,90.04,1980.88,40.47,4.1,1
+9/8/2024,Roast Beef,Buffet,North America,313,55.6,17402.8,29.7,3.5,0
+9/9/2024,Pasta,Buffet,Europe,221,58.58,12946.18,53.63,3.2,0
+9/10/2024,Sandwich,Café,Asia,319,27.16,8664.04,33.72,3.9,0
+9/11/2024,Lobster,Fine Dining,North America,252,52.35,13192.2,23.48,4.1,1
+9/12/2024,Coffee,Café,Asia,130,75.82,9856.6,37.27,3.3,0
+9/13/2024,Sandwich,Café,Africa,25,90.47,2261.75,44.3,3.5,0
+9/14/2024,Pizza,Fast Food,South America,384,36.38,13969.92,57.35,3,0
+9/15/2024,Pastry,Café,Europe,217,39.71,8617.07,39.51,4.7,1
+9/16/2024,Risotto,Fine Dining,South America,369,21.47,7922.43,55.87,3.2,0
+9/17/2024,Lobster,Fine Dining,North America,50,43.99,2199.5,59.3,3.2,0
+9/18/2024,Fried Chicken,Fast Food,Europe,487,97.1,47287.7,54.62,4.6,1
+9/19/2024,Lobster,Fine Dining,North America,454,82.98,37672.92,48.74,4.1,1
+9/20/2024,Coffee,Café,Europe,454,84.67,38440.18,28.2,4.9,1
+9/21/2024,Tacos,Fast Food,North America,294,23.95,7041.3,49.45,4.1,1
+9/22/2024,Pizza,Fast Food,North America,109,77.94,8495.46,23.49,4,0
+9/23/2024,Fried Chicken,Fast Food,North America,352,55.6,19571.2,22.07,3.7,0
+9/24/2024,Roast Beef,Buffet,North America,280,11.02,3085.6,59.6,3.6,0
+9/25/2024,Pastry,Café,Asia,103,29.19,3006.57,47.26,4.5,1
+9/26/2024,Pastry,Café,Africa,438,38.14,16705.32,57.18,4.7,1
+9/27/2024,Burger,Fast Food,North America,453,16.81,7614.93,49.23,4.9,1
+9/28/2024,Duck Confit,Fine Dining,North America,54,93.01,5022.54,48.86,3.1,0
+9/29/2024,Pasta,Buffet,Europe,347,83.65,29026.55,50.02,4.6,1
+9/30/2024,Lobster,Fine Dining,Asia,232,22.71,5268.72,29.43,4.3,1
+10/1/2024,Roast Beef,Buffet,North America,151,35.04,5291.04,43.53,4.4,1
+10/2/2024,Coffee,Café,South America,314,72.81,22862.34,55.99,4.2,1
+10/3/2024,Salad,Buffet,South America,42,46.68,1960.56,43.1,3.7,0
+10/4/2024,Sandwich,Café,North America,123,26.76,3291.48,41.71,3.9,0
+10/5/2024,Roast Beef,Buffet,North America,410,74.4,30504,47.75,3.3,0
+10/6/2024,Steak,Fine Dining,North America,176,52.07,9164.32,49.66,4.1,1
+10/7/2024,Steak,Fine Dining,North America,57,76.48,4359.36,48.28,4.6,1
+10/8/2024,Risotto,Fine Dining,South America,273,24.43,6669.39,48.56,4,0
+10/9/2024,Burger,Fast Food,Asia,372,14.78,5498.16,41.46,3.8,0
+10/10/2024,Dessert Platter,Buffet,Europe,235,62.38,14659.3,40.09,4.1,1
+10/11/2024,Fried Chicken,Fast Food,Europe,66,43.85,2894.1,50.88,3,0
+10/12/2024,Dessert Platter,Buffet,Africa,262,58.72,15384.64,48.65,4.2,1
+10/13/2024,Burger,Fast Food,North America,30,96.11,2883.3,33.7,3.5,0
+10/14/2024,Pizza,Fast Food,Africa,322,32.35,10416.7,44.6,4.8,1
+10/15/2024,Risotto,Fine Dining,South America,465,14.58,6779.7,30.24,4.5,1
+10/16/2024,Steak,Fine Dining,North America,479,14.71,7046.09,56.75,4.6,1
+10/17/2024,Fried Chicken,Fast Food,Africa,347,66.88,23207.36,50.85,3.7,0
+10/18/2024,Smoothie,Café,North America,48,14.9,715.2,53.62,4.8,1
+10/19/2024,Pasta,Buffet,Africa,321,27.41,8798.61,26.62,3.4,0
+10/20/2024,Coffee,Café,Africa,20,87.64,1752.8,40.75,4.2,1
+10/21/2024,Smoothie,Café,South America,450,10.2,4590,33.41,4.6,1
+10/22/2024,Salad,Buffet,North America,173,36.68,6345.64,35.93,4.1,1
+10/23/2024,Duck Confit,Fine Dining,Asia,313,37.9,11862.7,33.88,4.5,1
+10/24/2024,Smoothie,Café,Africa,147,26.34,3871.98,38.1,3.3,0
+10/25/2024,Fried Chicken,Fast Food,Africa,44,52.34,2302.96,36.76,4.8,1
+10/26/2024,Pizza,Fast Food,Africa,304,60.16,18288.64,45.29,3,0
+10/27/2024,Burger,Fast Food,Africa,474,97.68,46300.32,38.36,4.1,1
+10/28/2024,Pasta,Buffet,North America,495,55.83,27635.85,27.38,3.6,0
+10/29/2024,Risotto,Fine Dining,Europe,160,42.75,6840,37.07,4.6,1
+10/30/2024,Salad,Buffet,North America,51,49.48,2523.48,45,3.8,0
+10/31/2024,Pasta,Buffet,South America,443,60.81,26938.83,31.76,4.4,1
+11/1/2024,Pastry,Café,North America,495,50.7,25096.5,39.88,4.5,1
+11/2/2024,Pasta,Buffet,Europe,404,36.76,14851.04,23.02,4.5,1
+11/3/2024,Steak,Fine Dining,South America,477,90.26,43054.02,41.06,4.6,1
+11/4/2024,Burger,Fast Food,Asia,495,84.78,41966.1,54.68,3.8,0
+11/5/2024,Roast Beef,Buffet,Africa,266,29.12,7745.92,27.84,4,0
+11/6/2024,Lobster,Fine Dining,Africa,73,37.23,2717.79,42.78,4.8,1
+11/7/2024,Pasta,Buffet,Africa,283,14.45,4089.35,29.73,4.4,1
+11/8/2024,Tacos,Fast Food,North America,321,83.87,26922.27,35.89,4.3,1
+11/9/2024,Pastry,Café,North America,330,90.15,29749.5,20.52,3.2,0
+11/10/2024,Pasta,Buffet,South America,104,7.52,782.08,27.26,4.2,1
+11/11/2024,Sandwich,Café,South America,101,89.8,9069.8,52.7,3.7,0
+11/12/2024,Roast Beef,Buffet,Africa,405,39.49,15993.45,21.37,4.7,1
+11/13/2024,Roast Beef,Buffet,North America,441,78.51,34622.91,34.51,4.7,1
+11/14/2024,Sandwich,Café,Europe,361,79.08,28547.88,24.57,4.1,1
+11/15/2024,Smoothie,Café,North America,234,80.99,18951.66,37.01,3,0
+11/16/2024,Risotto,Fine Dining,Africa,28,56.46,1580.88,45.34,3.5,0
+11/17/2024,Pastry,Café,North America,297,84.32,25043.04,59.38,4.1,1
+11/18/2024,Coffee,Café,South America,117,30.87,3611.79,20.74,4.8,1
+11/19/2024,Pasta,Buffet,North America,61,59.77,3645.97,30.96,4.1,1
+11/20/2024,Risotto,Fine Dining,North America,397,73.42,29147.74,24.26,3.3,0
+11/21/2024,Tacos,Fast Food,North America,332,30.32,10066.24,49.29,3.5,0
+11/22/2024,Dessert Platter,Buffet,South America,328,21.66,7104.48,56.58,3.8,0
+11/23/2024,Steak,Fine Dining,Europe,141,45.09,6357.69,34.15,4.9,1
+11/24/2024,Duck Confit,Fine Dining,Asia,326,13.58,4427.08,50.84,3.1,0
+11/25/2024,Steak,Fine Dining,South America,315,46.53,14656.95,56.62,4.4,1
+11/26/2024,Tacos,Fast Food,South America,246,95.18,23414.28,35.87,4.9,1
+11/27/2024,Duck Confit,Fine Dining,North America,331,25.42,8414.02,21.25,3.5,0
+11/28/2024,Risotto,Fine Dining,South America,263,9.89,2601.07,39.85,4.2,1
+11/29/2024,Burger,Fast Food,South America,173,50.05,8658.65,33.78,3.7,0
+11/30/2024,Tacos,Fast Food,Africa,236,71.97,16984.92,43.93,3.9,0
+12/1/2024,Sandwich,Café,Africa,150,12.39,1858.5,20.09,4.9,1
+12/2/2024,Steak,Fine Dining,Europe,373,14.79,5516.67,32.58,4.6,1
+12/3/2024,Dessert Platter,Buffet,Asia,464,80.05,37143.2,47.62,4,0
+12/4/2024,Roast Beef,Buffet,Europe,337,96.03,32362.11,50.34,4.3,1
+12/5/2024,Lobster,Fine Dining,Asia,234,73.79,17266.86,45.49,5,1
+12/6/2024,Smoothie,Café,South America,287,26.01,7464.87,59.51,4.9,1
+12/7/2024,Steak,Fine Dining,North America,307,72.03,22113.21,57.01,3.4,0
+12/8/2024,Fried Chicken,Fast Food,Africa,269,34.72,9339.68,24.82,4.5,1
+12/9/2024,Duck Confit,Fine Dining,Asia,347,97.25,33745.75,57.77,3.9,0
+12/10/2024,Burger,Fast Food,Asia,292,66.77,19496.84,34.59,4.1,1
+12/11/2024,Burger,Fast Food,Africa,117,89.07,10421.19,41.21,3.9,0
+12/12/2024,Duck Confit,Fine Dining,North America,58,34.95,2027.1,41.58,4.6,1
+12/13/2024,Pasta,Buffet,South America,180,89.17,16050.6,44.63,3.5,0
+12/14/2024,Fried Chicken,Fast Food,South America,246,87.66,21564.36,20.85,4.7,1
+12/15/2024,Dessert Platter,Buffet,South America,293,94.21,27603.53,51.95,5,1
+12/16/2024,Duck Confit,Fine Dining,South America,465,13.41,6235.65,21.5,4,0
+12/17/2024,Pastry,Café,Asia,459,30.81,14141.79,35.93,3.2,0
+12/18/2024,Sandwich,Café,Africa,359,75.07,26950.13,29.55,3.2,0
+12/19/2024,Tacos,Fast Food,Europe,395,32.29,12754.55,31.85,3.5,0
+12/20/2024,Tacos,Fast Food,Europe,451,6.7,3021.7,59.51,3.9,0
+12/21/2024,Steak,Fine Dining,Europe,396,69.57,27549.72,28.73,4.9,1
+12/22/2024,Coffee,Café,Asia,446,60.91,27165.86,59.29,4.8,1
+12/23/2024,Duck Confit,Fine Dining,Africa,30,90.85,2725.5,59.57,4.5,1
+12/24/2024,Burger,Fast Food,North America,78,43.15,3365.7,53.51,3.5,0
+12/25/2024,Lobster,Fine Dining,Asia,385,26.91,10360.35,27.06,3.4,0
+12/26/2024,Fried Chicken,Fast Food,North America,278,83.49,23210.22,52.03,4.3,1
+12/27/2024,Smoothie,Café,North America,196,54.23,10629.08,43.89,4.1,1
+12/28/2024,Tacos,Fast Food,Europe,357,71.12,25389.84,26.16,4.6,1
+12/29/2024,Coffee,Café,North America,139,76.05,10570.95,21.39,4.8,1
+12/30/2024,Steak,Fine Dining,North America,117,48.46,5669.82,35.65,3.5,0
+12/31/2024,Salad,Buffet,Asia,156,9.22,1438.32,54.09,3.1,0
+1/1/2025,Sandwich,Café,Europe,44,57.33,2522.52,23.48,3.8,0
+1/2/2025,Fried Chicken,Fast Food,South America,347,71.09,24668.23,21.95,4.1,1
+1/3/2025,Pizza,Fast Food,South America,335,15.4,5159,55.78,5,1
+1/4/2025,Coffee,Café,Africa,59,88.88,5243.92,40.64,4.8,1
+1/5/2025,Duck Confit,Fine Dining,South America,75,67.9,5092.5,41.75,4.7,1
+1/6/2025,Fried Chicken,Fast Food,Europe,281,54.52,15320.12,54.73,3.5,0
+1/7/2025,Coffee,Café,Asia,78,20.24,1578.72,33.36,3.5,0
+1/8/2025,Pizza,Fast Food,South America,189,15.05,2844.45,47.96,3.4,0
+1/9/2025,Smoothie,Café,North America,254,96.32,24465.28,38.62,4.8,1
+1/10/2025,Coffee,Café,North America,382,26.72,10207.04,56.35,3,0
+1/11/2025,Steak,Fine Dining,Europe,225,76.88,17298,30.35,3.4,0
+1/12/2025,Steak,Fine Dining,Europe,65,36.01,2340.65,42.39,3.2,0
+1/13/2025,Pizza,Fast Food,Europe,207,5.86,1213.02,52.75,3.3,0
+1/14/2025,Lobster,Fine Dining,South America,252,96.48,24312.96,33.67,4.3,1
+1/15/2025,Dessert Platter,Buffet,Europe,56,14.74,825.44,57.49,4.4,1
+1/16/2025,Risotto,Fine Dining,South America,343,33.59,11521.37,48.33,3.1,0
+1/17/2025,Pizza,Fast Food,Africa,41,63.99,2623.59,21.83,4.7,1
+1/18/2025,Coffee,Café,Africa,194,97.04,18825.76,49.99,3.3,0
+1/19/2025,Risotto,Fine Dining,North America,48,7.1,340.8,32.94,4,0
+1/20/2025,Pasta,Buffet,Africa,490,47.36,23206.4,30.95,5,1
+1/21/2025,Pasta,Buffet,North America,416,86.15,35838.4,41.08,4.7,1
+1/22/2025,Pastry,Café,Africa,391,84.79,33152.89,50.91,3.5,0
+1/23/2025,Coffee,Café,North America,214,95.33,20400.62,26.04,3.9,0
+1/24/2025,Salad,Buffet,North America,322,44.87,14448.14,45.54,3.8,0
+1/25/2025,Pizza,Fast Food,North America,77,89.94,6925.38,29.2,3.4,0
+1/26/2025,Roast Beef,Buffet,Europe,300,72.92,21876,42.51,3.9,0
+1/27/2025,Roast Beef,Buffet,Africa,91,20.13,1831.83,28.15,3.2,0
+1/28/2025,Burger,Fast Food,South America,98,48.1,4713.8,41.21,3,0
+1/29/2025,Duck Confit,Fine Dining,South America,467,32.95,15387.65,56.47,4.9,1
+1/30/2025,Dessert Platter,Buffet,Africa,34,50.74,1725.16,24.69,3.3,0
+1/31/2025,Lobster,Fine Dining,North America,359,45.88,16470.92,28.02,4,0
+2/1/2025,Burger,Fast Food,Africa,233,60.29,14047.57,30.76,4.6,1
+2/2/2025,Burger,Fast Food,Europe,224,19.21,4303.04,38.58,4.4,1
+2/3/2025,Steak,Fine Dining,Asia,385,97.6,37576,48.88,4.3,1
+2/4/2025,Smoothie,Café,Europe,308,95.5,29414,56.31,4.4,1
+2/5/2025,Burger,Fast Food,Asia,107,18.86,2018.02,24.11,4.1,1
+2/6/2025,Steak,Fine Dining,Africa,329,63.72,20963.88,48.1,4.1,1
+2/7/2025,Duck Confit,Fine Dining,Africa,372,54.18,20154.96,23.51,3.7,0
+2/8/2025,Pasta,Buffet,Africa,135,38.99,5263.65,32.88,5,1
+2/9/2025,Pizza,Fast Food,South America,193,70.85,13674.05,52.86,3.1,0
+2/10/2025,Dessert Platter,Buffet,North America,379,65.46,24809.34,48.26,3.1,0
+2/11/2025,Sandwich,Café,Europe,92,9.94,914.48,41.65,4.4,1
+2/12/2025,Steak,Fine Dining,South America,347,72.84,25275.48,52.07,3.7,0
+2/13/2025,Risotto,Fine Dining,South America,402,12.61,5069.22,55.79,4.1,1
+2/14/2025,Duck Confit,Fine Dining,South America,41,47.97,1966.77,45.74,4.1,1
+2/15/2025,Tacos,Fast Food,Asia,33,12.75,420.75,22.41,3.5,0
+2/16/2025,Steak,Fine Dining,Africa,320,63.5,20320,33.16,3.9,0
+2/17/2025,Tacos,Fast Food,Europe,411,87.82,36094.02,37.35,3.1,0
+2/18/2025,Fried Chicken,Fast Food,Europe,101,6.98,704.98,46.13,3.7,0
+2/19/2025,Sandwich,Café,North America,380,51.86,19706.8,23.26,3.8,0
+2/20/2025,Pasta,Buffet,South America,457,7.91,3614.87,30.31,3.9,0
+2/21/2025,Duck Confit,Fine Dining,North America,232,74.08,17186.56,49.71,3.9,0
+2/22/2025,Sandwich,Café,South America,239,40.25,9619.75,59.51,3.1,0
+2/23/2025,Dessert Platter,Buffet,Asia,454,59.97,27226.38,37.54,4.5,1
+2/24/2025,Roast Beef,Buffet,Europe,85,61.78,5251.3,51.72,4.3,1
+2/25/2025,Pizza,Fast Food,Africa,390,31.97,12468.3,34.37,3.8,0
+2/26/2025,Tacos,Fast Food,South America,59,84.42,4980.78,29.43,4.6,1
+2/27/2025,Sandwich,Café,North America,259,62.18,16104.62,45.3,3.7,0
+2/28/2025,Fried Chicken,Fast Food,North America,394,44.24,17430.56,22.77,3.9,0
+3/1/2025,Dessert Platter,Buffet,Europe,400,47.3,18920,40.59,3.7,0
+3/2/2025,Duck Confit,Fine Dining,South America,250,20.53,5132.5,35.64,4.9,1
+3/3/2025,Pizza,Fast Food,Africa,182,67.39,12264.98,33.01,4.5,1
+3/4/2025,Fried Chicken,Fast Food,South America,320,27.52,8806.4,29.39,4.8,1
+3/5/2025,Duck Confit,Fine Dining,Africa,289,36.43,10528.27,37.95,4.3,1
+3/6/2025,Pastry,Café,Africa,276,47.7,13165.2,43.52,4.9,1
+3/7/2025,Fried Chicken,Fast Food,North America,83,39.13,3247.79,35.17,4.2,1
+3/8/2025,Pizza,Fast Food,South America,223,50.09,11170.07,53.77,4.6,1
+3/9/2025,Roast Beef,Buffet,South America,386,87.49,33771.14,28.23,3.2,0
+3/10/2025,Smoothie,Café,Asia,149,16.68,2485.32,29.25,3.1,0
+3/11/2025,Sandwich,Café,South America,138,26.35,3636.3,27.2,3.2,0
+3/12/2025,Roast Beef,Buffet,Europe,198,8.95,1772.1,25.93,5,1
+3/13/2025,Risotto,Fine Dining,Africa,270,5.47,1476.9,58.07,4.3,1
+3/14/2025,Pasta,Buffet,North America,58,48.2,2795.6,40.62,4,0
+3/15/2025,Fried Chicken,Fast Food,North America,359,16.95,6085.05,25.31,3.3,0
+3/16/2025,Pasta,Buffet,South America,399,68.98,27523.02,58.8,3.2,0
+3/17/2025,Smoothie,Café,Europe,176,47.16,8300.16,54.73,3.4,0
+3/18/2025,Pastry,Café,North America,212,84.62,17939.44,57.78,4.4,1
+3/19/2025,Smoothie,Café,Europe,485,63.7,30894.5,54.76,4.1,1
+3/20/2025,Salad,Buffet,Europe,494,93.44,46159.36,47.58,4.4,1
+3/21/2025,Smoothie,Café,South America,306,67.59,20682.54,35.75,4.3,1
+3/22/2025,Pasta,Buffet,South America,465,67.5,31387.5,59.98,3.1,0
+3/23/2025,Pastry,Café,North America,180,43.66,7858.8,54.83,4.6,1
+3/24/2025,Smoothie,Café,Europe,178,75.15,13376.7,55.14,3.8,0
+3/25/2025,Fried Chicken,Fast Food,Europe,121,46.63,5642.23,56.06,4.8,1
+3/26/2025,Smoothie,Café,Africa,358,87.55,31342.9,35.03,3.6,0
+3/27/2025,Roast Beef,Buffet,North America,232,35.84,8314.88,34.66,3.8,0
+3/28/2025,Smoothie,Café,North America,112,47.63,5334.56,29.5,3.7,0
+3/29/2025,Steak,Fine Dining,South America,493,60.77,29959.61,26.74,4.3,1
+3/30/2025,Lobster,Fine Dining,South America,22,56.52,1243.44,58.06,4.7,1
+3/31/2025,Risotto,Fine Dining,North America,240,37.42,8980.8,35.21,3.8,0
+4/1/2025,Lobster,Fine Dining,Europe,482,55.69,26842.58,44.32,4.5,1
+4/2/2025,Tacos,Fast Food,Asia,321,73.22,23503.62,58.22,3,0
+4/3/2025,Risotto,Fine Dining,Africa,355,66.51,23611.05,55.92,3.5,0
+4/4/2025,Roast Beef,Buffet,Europe,70,10.73,751.1,57.38,3.7,0
+4/5/2025,Burger,Fast Food,Asia,353,51.16,18059.48,30.27,3.6,0
+4/6/2025,Lobster,Fine Dining,Asia,176,81.29,14307.04,41.57,3.6,0
+4/7/2025,Tacos,Fast Food,South America,165,42.99,7093.35,59.07,4.6,1
+4/8/2025,Dessert Platter,Buffet,Africa,478,16.71,7987.38,54.38,4.6,1
+4/9/2025,Salad,Buffet,Asia,90,33.05,2974.5,51.74,3.4,0
+4/10/2025,Pizza,Fast Food,Europe,103,50.94,5246.82,52.24,4.1,1
+4/11/2025,Burger,Fast Food,Europe,381,15.67,5970.27,20.1,4.3,1
+4/12/2025,Dessert Platter,Buffet,Asia,233,61.39,14303.87,51.75,4.3,1
+4/13/2025,Pastry,Café,Europe,144,91.06,13112.64,50.8,4.1,1
+4/14/2025,Pasta,Buffet,South America,312,33.7,10514.4,49.28,4.7,1
+4/15/2025,Roast Beef,Buffet,North America,221,81.91,18102.11,50.67,3.3,0
+4/16/2025,Burger,Fast Food,North America,88,20.96,1844.48,49.47,4.7,1
+4/17/2025,Pasta,Buffet,North America,168,14.09,2367.12,20.95,4.3,1
+4/18/2025,Lobster,Fine Dining,Asia,30,27.03,810.9,35.64,4.2,1
+4/19/2025,Salad,Buffet,Europe,428,98.84,42303.52,25.46,4.4,1
+4/20/2025,Fried Chicken,Fast Food,Asia,61,45.68,2786.48,48.7,4.4,1
+4/21/2025,Tacos,Fast Food,Asia,207,82.78,17135.46,44.13,3.7,0
+4/22/2025,Roast Beef,Buffet,Africa,186,78.4,14582.4,30.6,4.3,1
+4/23/2025,Pastry,Café,Europe,406,43.11,17502.66,34.68,3.7,0
+4/24/2025,Duck Confit,Fine Dining,South America,288,54.31,15641.28,22.7,4.6,1
+4/25/2025,Risotto,Fine Dining,South America,179,56.3,10077.7,55.2,4.3,1
+4/26/2025,Pizza,Fast Food,North America,400,48.4,19360,27.61,3.1,0
+4/27/2025,Sandwich,Café,Europe,277,39.48,10935.96,59.82,3.9,0
+4/28/2025,Coffee,Café,Europe,283,60.15,17022.45,23.55,4.9,1
+4/29/2025,Smoothie,Café,Asia,322,24.09,7756.98,41.43,3.2,0
+4/30/2025,Coffee,Café,Africa,74,76.84,5686.16,33.9,4.3,1
+5/1/2025,Smoothie,Café,Europe,163,41.34,6738.42,24.79,4.9,1
+5/2/2025,Lobster,Fine Dining,Africa,24,75.03,1800.72,50.74,3.5,0
+5/3/2025,Steak,Fine Dining,Asia,168,13.83,2323.44,30.28,4.6,1
+5/4/2025,Roast Beef,Buffet,North America,180,62.81,11305.8,40.27,3.3,0
+5/5/2025,Sandwich,Café,South America,311,33.8,10511.8,30.52,3.7,0
+5/6/2025,Coffee,Café,South America,277,94.01,26040.77,42.15,3.6,0
+5/7/2025,Sandwich,Café,North America,209,47.48,9923.32,44.02,4,0
+5/8/2025,Sandwich,Café,Asia,361,58.82,21234.02,35.64,4,0
+5/9/2025,Salad,Buffet,North America,61,56.27,3432.47,45.12,4.3,1
+5/10/2025,Burger,Fast Food,South America,481,81.56,39230.36,51.6,3.6,0
+5/11/2025,Risotto,Fine Dining,South America,418,43.28,18091.04,26.94,4.4,1
+5/12/2025,Smoothie,Café,Asia,295,59.44,17534.8,57.31,4.2,1
+5/13/2025,Pasta,Buffet,Europe,329,34.8,11449.2,44.25,3.3,0
+5/14/2025,Burger,Fast Food,Asia,329,83.79,27566.91,32.7,4.9,1
+5/15/2025,Burger,Fast Food,Asia,160,39.92,6387.2,22.73,3.1,0
+5/16/2025,Sandwich,Café,Africa,98,96.5,9457,41.98,4.9,1
+5/17/2025,Steak,Fine Dining,Europe,111,34.62,3842.82,40.25,3.9,0
+5/18/2025,Steak,Fine Dining,South America,466,65.88,30700.08,28.64,4.2,1
+5/19/2025,Salad,Buffet,North America,170,19.44,3304.8,22.45,4.6,1
+5/20/2025,Tacos,Fast Food,Africa,364,10.53,3832.92,59.79,3.1,0
+5/21/2025,Pasta,Buffet,Asia,482,98.45,47452.9,29.57,3.3,0
+5/22/2025,Coffee,Café,South America,175,33.81,5916.75,24.04,4.4,1
+5/23/2025,Steak,Fine Dining,Asia,116,53.4,6194.4,59.87,4.6,1
+5/24/2025,Pastry,Café,Africa,399,34.09,13601.91,44.96,4.1,1
+5/25/2025,Dessert Platter,Buffet,North America,197,17.42,3431.74,55.46,3.9,0
+5/26/2025,Pizza,Fast Food,North America,174,44.34,7715.16,53.1,4.5,1
+5/27/2025,Dessert Platter,Buffet,South America,152,6.05,919.6,36.65,4,0
+5/28/2025,Coffee,Café,North America,249,29.68,7390.32,50.41,3.3,0
+5/29/2025,Fried Chicken,Fast Food,Europe,32,6.15,196.8,29.65,5,1
+5/30/2025,Fried Chicken,Fast Food,South America,192,9.05,1737.6,34.86,3.5,0
+5/31/2025,Smoothie,Café,Africa,424,85.21,36129.04,23.92,4,0
+6/1/2025,Risotto,Fine Dining,Asia,53,35.84,1899.52,49.49,4,0
+6/2/2025,Lobster,Fine Dining,South America,240,42.48,10195.2,38.38,4.6,1
+6/3/2025,Risotto,Fine Dining,South America,124,14.7,1822.8,46.35,4.9,1
+6/4/2025,Tacos,Fast Food,Europe,79,12.26,968.54,31.17,4.9,1
+6/5/2025,Tacos,Fast Food,North America,296,83.39,24683.44,39.82,3.8,0
+6/6/2025,Steak,Fine Dining,Africa,219,26.56,5816.64,55.58,3.9,0
+6/7/2025,Risotto,Fine Dining,North America,486,15.04,7309.44,59.53,3.9,0
+6/8/2025,Coffee,Café,South America,352,8.61,3030.72,49.85,4.3,1
+6/9/2025,Risotto,Fine Dining,Europe,36,95.87,3451.32,49.5,3.7,0
+6/10/2025,Pastry,Café,Africa,158,97.22,15360.76,57.69,4.6,1
+6/11/2025,Tacos,Fast Food,North America,461,14.35,6615.35,46.41,4.5,1
+6/12/2025,Risotto,Fine Dining,Europe,157,6.99,1097.43,23.29,4.9,1
+6/13/2025,Smoothie,Café,Europe,155,78.08,12102.4,44.99,3.8,0
+6/14/2025,Lobster,Fine Dining,South America,311,63.43,19726.73,50.99,4.3,1
+6/15/2025,Fried Chicken,Fast Food,North America,209,90.1,18830.9,32.89,3.3,0
+6/16/2025,Smoothie,Café,Africa,277,62.18,17223.86,43.3,4.5,1
+6/17/2025,Tacos,Fast Food,Africa,307,67.37,20682.59,25.12,3.7,0
+6/18/2025,Fried Chicken,Fast Food,Europe,476,40.36,19211.36,37.28,3.9,0
+6/19/2025,Sandwich,Café,Europe,297,31.01,9209.97,57.13,4.4,1
+6/20/2025,Fried Chicken,Fast Food,North America,132,66.35,8758.2,31.44,4.6,1
+6/21/2025,Pasta,Buffet,Africa,58,85.42,4954.36,56.76,3.5,0
+6/22/2025,Risotto,Fine Dining,North America,145,84.99,12323.55,49.14,4.6,1
+6/23/2025,Salad,Buffet,South America,243,21.86,5311.98,41.8,5,1
+6/24/2025,Burger,Fast Food,Africa,367,9.1,3339.7,26.59,3.3,0
+6/25/2025,Risotto,Fine Dining,South America,69,25.28,1744.32,40.23,4.7,1
+6/26/2025,Pizza,Fast Food,Asia,190,77.03,14635.7,49.74,4.2,1
+6/27/2025,Steak,Fine Dining,South America,38,19.4,737.2,23.75,4.2,1
+6/28/2025,Roast Beef,Buffet,North America,147,46.21,6792.87,26.43,4.1,1
+6/29/2025,Sandwich,Café,North America,148,75.46,11168.08,55.26,3.6,0
+6/30/2025,Roast Beef,Buffet,Asia,339,81.01,27462.39,28.16,4.1,1
+7/1/2025,Tacos,Fast Food,North America,250,63.42,15855,47.52,3.8,0
+7/2/2025,Tacos,Fast Food,Asia,253,77.29,19554.37,21.41,4.5,1
+7/3/2025,Duck Confit,Fine Dining,Africa,140,96.02,13442.8,34.72,3.7,0
+7/4/2025,Sandwich,Café,North America,242,34.03,8235.26,55.07,5,1
+7/5/2025,Fried Chicken,Fast Food,Europe,130,47.62,6190.6,48.88,4.8,1
+7/6/2025,Pizza,Fast Food,South America,173,42.19,7298.87,36.5,4.4,1
+7/7/2025,Burger,Fast Food,Africa,57,20.85,1188.45,27.25,3.8,0
+7/8/2025,Duck Confit,Fine Dining,Asia,138,88.05,12150.9,40.4,4.4,1
+7/9/2025,Pizza,Fast Food,South America,355,26.42,9379.1,48.12,3.1,0
+7/10/2025,Dessert Platter,Buffet,Africa,181,61.94,11211.14,44.09,3,0
+7/11/2025,Salad,Buffet,South America,338,12.32,4164.16,22.34,3.7,0
+7/12/2025,Sandwich,Café,South America,333,72.23,24052.59,51.54,4,0
+7/13/2025,Pizza,Fast Food,South America,247,16.63,4107.61,49.42,3.5,0
+7/14/2025,Sandwich,Café,Africa,135,10.94,1476.9,52.05,4.5,1
+7/15/2025,Duck Confit,Fine Dining,North America,137,66.04,9047.48,36.85,4.3,1
+7/16/2025,Fried Chicken,Fast Food,North America,66,16.24,1071.84,36.4,4.7,1
+7/17/2025,Burger,Fast Food,Europe,378,59.33,22426.74,43.51,3.4,0
+7/18/2025,Roast Beef,Buffet,Asia,157,36.78,5774.46,21.05,3,0
+7/19/2025,Lobster,Fine Dining,North America,137,30.94,4238.78,40.72,3.6,0
+7/20/2025,Dessert Platter,Buffet,South America,422,29.63,12503.86,37.19,4.7,1
+7/21/2025,Pizza,Fast Food,Asia,339,22.68,7688.52,52.11,3.9,0
+7/22/2025,Sandwich,Café,South America,375,17.68,6630,23.22,4.5,1
+7/23/2025,Coffee,Café,Europe,299,74.3,22215.7,50.62,3.3,0
+7/24/2025,Burger,Fast Food,North America,383,17.86,6840.38,50.06,4.3,1
+7/25/2025,Lobster,Fine Dining,North America,232,11.55,2679.6,22.28,3.6,0
+7/26/2025,Roast Beef,Buffet,Asia,410,28.46,11668.6,56.25,3.5,0
+7/27/2025,Fried Chicken,Fast Food,South America,419,77.14,32321.66,37.99,4.6,1
+7/28/2025,Fried Chicken,Fast Food,Europe,348,51.32,17859.36,21.34,3.1,0
+7/29/2025,Duck Confit,Fine Dining,Europe,382,18.23,6963.86,41.3,3.8,0
+7/30/2025,Risotto,Fine Dining,Asia,89,90.48,8052.72,20.87,4.3,1
+7/31/2025,Duck Confit,Fine Dining,South America,491,58.22,28586.02,57.47,3.1,0
+8/1/2025,Sandwich,Café,South America,332,51.98,17257.36,59.18,3.3,0
+8/2/2025,Smoothie,Café,South America,237,23.16,5488.92,33.53,3.6,0
+8/3/2025,Duck Confit,Fine Dining,South America,403,96.9,39050.7,27.32,3,0
+8/4/2025,Steak,Fine Dining,North America,215,44.71,9612.65,23.55,4.4,1
+8/5/2025,Duck Confit,Fine Dining,Europe,100,98.15,9815,29.1,3.8,0
+8/6/2025,Pasta,Buffet,Africa,188,80.21,15079.48,41.95,4.2,1
+8/7/2025,Roast Beef,Buffet,Europe,117,51.05,5972.85,26.63,4.9,1
+8/8/2025,Salad,Buffet,Asia,76,68.56,5210.56,38.49,3.8,0
+8/9/2025,Sandwich,Café,South America,186,56.82,10568.52,22.49,4,0
+8/10/2025,Pasta,Buffet,Africa,157,97.92,15373.44,51.76,4,0
+8/11/2025,Pasta,Buffet,Europe,410,87.85,36018.5,41.79,4.5,1
+8/12/2025,Smoothie,Café,North America,162,24.46,3962.52,55.11,4.8,1
+8/13/2025,Coffee,Café,Asia,289,27.69,8002.41,38.05,5,1
+8/14/2025,Pizza,Fast Food,Africa,388,7.58,2941.04,22.61,3.9,0
+8/15/2025,Dessert Platter,Buffet,North America,116,42.12,4885.92,51.93,3.7,0
+8/16/2025,Dessert Platter,Buffet,Africa,108,42.75,4617,23.74,3.9,0
+8/17/2025,Risotto,Fine Dining,Asia,287,54.72,15704.64,31.49,4.6,1
+8/18/2025,Dessert Platter,Buffet,Asia,104,34.67,3605.68,45.71,3.4,0
+8/19/2025,Duck Confit,Fine Dining,South America,123,54.42,6693.66,37.9,4.1,1
+8/20/2025,Burger,Fast Food,Africa,355,86.43,30682.65,56.25,3.6,0
+8/21/2025,Pastry,Café,Africa,436,61.82,26953.52,21.34,3.7,0
+8/22/2025,Burger,Fast Food,North America,126,34.75,4378.5,51.94,4.9,1
+8/23/2025,Pizza,Fast Food,North America,51,16.18,825.18,49.59,3.6,0
+8/24/2025,Salad,Buffet,Europe,82,51.11,4191.02,24.9,4.5,1
+8/25/2025,Fried Chicken,Fast Food,North America,279,99.72,27821.88,59.19,4.3,1
+8/26/2025,Risotto,Fine Dining,Europe,302,70.25,21215.5,23.72,3.1,0
+8/27/2025,Risotto,Fine Dining,Africa,401,41.01,16445.01,58.94,3.7,0
+8/28/2025,Steak,Fine Dining,Europe,391,92.23,36061.93,24.43,4.5,1
+8/29/2025,Salad,Buffet,Africa,383,34.84,13343.72,30.17,4.6,1
+8/30/2025,Tacos,Fast Food,Africa,495,54.92,27185.4,29.77,3.2,0
+8/31/2025,Pizza,Fast Food,Africa,209,73.31,15321.79,36.8,4.8,1
+9/1/2025,Lobster,Fine Dining,South America,450,23.17,10426.5,44.55,3.9,0
+9/2/2025,Pasta,Buffet,Asia,292,84.94,24802.48,38.85,5,1
+9/3/2025,Lobster,Fine Dining,Africa,231,75.23,17378.13,24.25,3.6,0
+9/4/2025,Salad,Buffet,Europe,175,69.76,12208,26.69,4.3,1
+9/5/2025,Sandwich,Café,Africa,475,11.9,5652.5,23.08,3.7,0
+9/6/2025,Coffee,Café,Asia,313,39.24,12282.12,22.74,4.5,1
+9/7/2025,Lobster,Fine Dining,South America,161,90.84,14625.24,29.31,4.6,1
+9/8/2025,Coffee,Café,Asia,352,90.39,31817.28,46.03,4.7,1
+9/9/2025,Pizza,Fast Food,North America,426,21.06,8971.56,35.59,3.8,0
+9/10/2025,Salad,Buffet,North America,119,41.25,4908.75,25.15,3.8,0
+9/11/2025,Coffee,Café,South America,103,6.71,691.13,36.86,3.1,0
+9/12/2025,Lobster,Fine Dining,Africa,234,17.11,4003.74,48.31,4.9,1
+9/13/2025,Dessert Platter,Buffet,Asia,220,84.75,18645,59.27,4.2,1
+9/14/2025,Fried Chicken,Fast Food,South America,270,64.68,17463.6,41.31,4.3,1
+9/15/2025,Roast Beef,Buffet,South America,441,16.42,7241.22,22.73,3.5,0
+9/16/2025,Sandwich,Café,Europe,339,58.88,19960.32,31.35,4.6,1
+9/17/2025,Lobster,Fine Dining,Europe,246,26.5,6519,49.21,4.2,1
+9/18/2025,Sandwich,Café,Europe,495,85.97,42555.15,46.71,4.2,1
+9/19/2025,Tacos,Fast Food,Africa,146,64.49,9415.54,41.25,4.7,1
+9/20/2025,Dessert Platter,Buffet,Europe,287,60.37,17326.19,59.82,4.7,1
+9/21/2025,Duck Confit,Fine Dining,Europe,168,11.05,1856.4,53.25,4.2,1
+9/22/2025,Salad,Buffet,North America,464,8.1,3758.4,54.74,3.1,0
+9/23/2025,Smoothie,Café,South America,27,54.16,1462.32,37.22,3.6,0
+9/24/2025,Burger,Fast Food,Europe,193,78.52,15154.36,44.08,4.8,1
+9/25/2025,Roast Beef,Buffet,Africa,425,62.67,26634.75,45.25,4.2,1
+9/26/2025,Roast Beef,Buffet,Asia,198,27.56,5456.88,40.49,3.2,0
+9/27/2025,Salad,Buffet,Europe,448,97.22,43554.56,30.51,3.5,0
+9/28/2025,Salad,Buffet,Africa,458,98.46,45094.68,30.76,3.8,0
+9/29/2025,Lobster,Fine Dining,Asia,172,5.28,908.16,21.59,4.2,1
+9/30/2025,Sandwich,Café,Asia,155,27.69,4291.95,38.79,3.9,0
+10/1/2025,Pasta,Buffet,Europe,260,64.14,16676.4,38.79,3.9,0
+10/2/2025,Sandwich,Café,Asia,331,61.13,20234.03,41.48,4.7,1
+10/3/2025,Lobster,Fine Dining,North America,155,8.49,1315.95,24.32,3.7,0
+10/4/2025,Roast Beef,Buffet,Asia,264,59.34,15665.76,40.51,3.6,0
+10/5/2025,Burger,Fast Food,South America,284,82.58,23452.72,31.38,4.6,1
+10/6/2025,Steak,Fine Dining,Asia,326,88.59,28880.34,42.99,3.1,0
+10/7/2025,Fried Chicken,Fast Food,Asia,286,9.26,2648.36,38.02,4.9,1
+10/8/2025,Sandwich,Café,South America,20,42.04,840.8,49.19,4.8,1
+10/9/2025,Smoothie,Café,North America,287,69.09,19828.83,31.87,4.4,1
+10/10/2025,Coffee,Café,Africa,472,5.15,2430.8,45.46,3.1,0
+10/11/2025,Coffee,Café,Africa,196,62.36,12222.56,47.46,3.2,0
+10/12/2025,Fried Chicken,Fast Food,Europe,146,67.95,9920.7,23.69,4.2,1
+10/13/2025,Salad,Buffet,Africa,132,11.75,1551,23.21,3.7,0
+10/14/2025,Tacos,Fast Food,North America,466,66.38,30933.08,45.86,4.8,1
+10/15/2025,Risotto,Fine Dining,Asia,417,65.43,27284.31,56.53,4.2,1
+10/16/2025,Burger,Fast Food,Africa,278,73.78,20510.84,24.82,4.8,1
+10/17/2025,Duck Confit,Fine Dining,Europe,406,55.73,22626.38,25.69,3,0
+10/18/2025,Steak,Fine Dining,South America,438,47.64,20866.32,23.38,3.8,0
+10/19/2025,Steak,Fine Dining,Europe,232,81.76,18968.32,28.64,3.9,0
+10/20/2025,Fried Chicken,Fast Food,Europe,303,41.8,12665.4,54.07,3.8,0
+10/21/2025,Coffee,Café,Europe,456,86.87,39612.72,43.61,3.5,0
+10/22/2025,Duck Confit,Fine Dining,South America,470,47.76,22447.2,43.17,4.5,1
+10/23/2025,Sandwich,Café,Africa,379,89.52,33928.08,20.49,3.7,0
+10/24/2025,Tacos,Fast Food,North America,119,42.33,5037.27,41.03,4,0
+10/25/2025,Dessert Platter,Buffet,Europe,440,66.35,29194,21.79,4.5,1
+10/26/2025,Salad,Buffet,Europe,167,37.28,6225.76,40.69,3.8,0
+10/27/2025,Steak,Fine Dining,Europe,414,34.57,14311.98,47.08,4.2,1
+10/28/2025,Salad,Buffet,Africa,135,60.12,8116.2,42.39,3.2,0
+10/29/2025,Sandwich,Café,North America,384,97.34,37378.56,29.14,5,1
+10/30/2025,Pizza,Fast Food,Africa,94,17.9,1682.6,23.97,3.4,0
+10/31/2025,Pizza,Fast Food,Asia,467,44.34,20706.78,35.82,3.6,0
+11/1/2025,Sandwich,Café,Europe,418,51.35,21464.3,25.2,4.7,1
+11/2/2025,Smoothie,Café,Asia,189,40.61,7675.29,38.96,3.9,0
+11/3/2025,Risotto,Fine Dining,Asia,220,98.48,21665.6,31.54,4.9,1
+11/4/2025,Dessert Platter,Buffet,South America,243,37.34,9073.62,41.66,3.3,0
+11/5/2025,Burger,Fast Food,Europe,416,56.46,23487.36,50.48,4.7,1
+11/6/2025,Pasta,Buffet,South America,373,29.64,11055.72,27.78,3.1,0
+11/7/2025,Fried Chicken,Fast Food,North America,319,83.92,26770.48,41.79,3.3,0
+11/8/2025,Roast Beef,Buffet,Asia,144,47.18,6793.92,45.05,4,0
+11/9/2025,Roast Beef,Buffet,Asia,118,88.63,10458.34,44.94,4.1,1
+11/10/2025,Salad,Buffet,Europe,294,24.12,7091.28,35.81,3.1,0
+11/11/2025,Steak,Fine Dining,Europe,120,56.59,6790.8,29.11,4.9,1
+11/12/2025,Pizza,Fast Food,Europe,373,73.6,27452.8,41.34,4.7,1
+11/13/2025,Tacos,Fast Food,South America,265,80.1,21226.5,24.99,4.6,1
+11/14/2025,Pastry,Café,South America,444,88.32,39214.08,57.76,3.3,0
+11/15/2025,Duck Confit,Fine Dining,North America,173,98.19,16986.87,39.34,4.7,1
+11/16/2025,Pasta,Buffet,North America,269,51.68,13901.92,40.9,4.1,1
+11/17/2025,Steak,Fine Dining,Asia,211,51.77,10923.47,43.09,4.7,1
+11/18/2025,Tacos,Fast Food,South America,101,47.13,4760.13,44.08,4.2,1
+11/19/2025,Fried Chicken,Fast Food,South America,182,24.05,4377.1,24.37,4.7,1
+11/20/2025,Burger,Fast Food,South America,356,85.46,30423.76,55.72,3.1,0
+11/21/2025,Fried Chicken,Fast Food,Europe,342,47.59,16275.78,40.42,4.3,1
+11/22/2025,Risotto,Fine Dining,North America,227,77.45,17581.15,57.17,3.1,0
+11/23/2025,Salad,Buffet,North America,73,55.09,4021.57,45.3,4.3,1
+11/24/2025,Salad,Buffet,North America,213,36.67,7810.71,49.32,4.1,1
+11/25/2025,Burger,Fast Food,North America,322,99.1,31910.2,28.03,5,1
+11/26/2025,Pizza,Fast Food,North America,49,6.36,311.64,49.51,4.7,1
+11/27/2025,Pastry,Café,South America,418,18.57,7762.26,50.14,4.5,1
+11/28/2025,Duck Confit,Fine Dining,Europe,220,77.78,17111.6,53.84,4.2,1
+11/29/2025,Duck Confit,Fine Dining,Africa,42,51.32,2155.44,23.11,3.8,0
+11/30/2025,Dessert Platter,Buffet,Africa,94,38.14,3585.16,24.44,4.6,1
+12/1/2025,Smoothie,Café,South America,499,11.87,5923.13,58.2,4,0
+12/2/2025,Tacos,Fast Food,South America,85,12.3,1045.5,40.02,4.6,1
+12/3/2025,Fried Chicken,Fast Food,Europe,377,9.77,3683.29,22.92,3.8,0
+12/4/2025,Steak,Fine Dining,Europe,434,27.08,11752.72,31.24,4.6,1
+12/5/2025,Burger,Fast Food,Africa,401,30.29,12146.29,20.88,4.2,1
+12/6/2025,Sandwich,Café,North America,340,57.15,19431,28.77,3.1,0
+12/7/2025,Pasta,Buffet,South America,294,66.54,19562.76,24.92,4.8,1
+12/8/2025,Burger,Fast Food,Asia,51,47.69,2432.19,43.43,4.2,1
+12/9/2025,Lobster,Fine Dining,Africa,167,69.85,11664.95,29.68,4.4,1
+12/10/2025,Salad,Buffet,Africa,427,32.55,13898.85,42.53,3.2,0
+12/11/2025,Pastry,Café,Africa,490,73.46,35995.4,36.06,3.3,0
+12/12/2025,Pizza,Fast Food,South America,357,83.26,29723.82,48.87,3.5,0
+12/13/2025,Lobster,Fine Dining,North America,98,14.76,1446.48,27.56,4.6,1
+12/14/2025,Steak,Fine Dining,Africa,115,61.38,7058.7,55.83,4.2,1
+12/15/2025,Salad,Buffet,Asia,444,37.34,16578.96,57.62,3.2,0
+12/16/2025,Pasta,Buffet,Africa,158,83.54,13199.32,25.2,4.1,1
+12/17/2025,Fried Chicken,Fast Food,South America,447,59.32,26516.04,56.29,4.9,1
+12/18/2025,Pasta,Buffet,South America,196,40.84,8004.64,57.45,4.4,1
+12/19/2025,Tacos,Fast Food,Asia,490,51.91,25435.9,35.51,4.3,1
+12/20/2025,Risotto,Fine Dining,South America,458,5.41,2477.78,26.68,4.4,1
+12/21/2025,Risotto,Fine Dining,Asia,120,96.77,11612.4,50.44,4.9,1
+12/22/2025,Dessert Platter,Buffet,Asia,113,30.55,3452.15,39.02,4.3,1
+12/23/2025,Coffee,Café,South America,317,14.96,4742.32,39.94,3.8,0
+12/24/2025,Salad,Buffet,South America,374,48.48,18131.52,28.36,3.7,0
+12/25/2025,Steak,Fine Dining,South America,380,9.97,3788.6,50.7,3.8,0
+12/26/2025,Risotto,Fine Dining,South America,50,73.37,3668.5,34.85,4.7,1
+12/27/2025,Fried Chicken,Fast Food,Asia,459,66.53,30537.27,51.85,4.5,1
+12/28/2025,Steak,Fine Dining,Asia,181,42.5,7692.5,57.23,3.3,0
+12/29/2025,Roast Beef,Buffet,North America,47,97.59,4586.73,22.09,4.4,1
+12/30/2025,Dessert Platter,Buffet,Africa,457,60.02,27429.14,23.41,3.1,0
+12/31/2025,Dessert Platter,Buffet,Asia,332,83.21,27625.72,51.28,4.1,1
+1/1/2026,Tacos,Fast Food,South America,72,70.36,5065.92,29.68,4.8,1
+1/2/2026,Roast Beef,Buffet,Africa,489,72.39,35398.71,57.95,3.1,0
+1/3/2026,Duck Confit,Fine Dining,Africa,121,55.44,6708.24,43.81,3,0
+1/4/2026,Fried Chicken,Fast Food,South America,428,96.53,41314.84,40.76,4.4,1
+1/5/2026,Dessert Platter,Buffet,Africa,138,78.53,10837.14,50.92,4,0
+1/6/2026,Pasta,Buffet,North America,479,16.93,8109.47,20.68,4.5,1
+1/7/2026,Roast Beef,Buffet,North America,252,16.42,4137.84,30.62,3,0
+1/8/2026,Tacos,Fast Food,Europe,52,75.21,3910.92,28.93,4.3,1
+1/9/2026,Burger,Fast Food,Africa,35,58.97,2063.95,46.52,4.1,1
+1/10/2026,Roast Beef,Buffet,Europe,130,69.18,8993.4,41.88,4.7,1
+1/11/2026,Coffee,Café,Asia,475,24.67,11718.25,26.09,4.8,1
+1/12/2026,Smoothie,Café,Asia,117,62.31,7290.27,38.94,3.1,0
+1/13/2026,Pastry,Café,Africa,23,95.99,2207.77,57.71,4.6,1
+1/14/2026,Pizza,Fast Food,Africa,487,56.73,27627.51,58.51,3.2,0
+1/15/2026,Risotto,Fine Dining,South America,36,26.41,950.76,27.83,3.3,0
+1/16/2026,Duck Confit,Fine Dining,Asia,44,79.23,3486.12,43.13,3.3,0
+1/17/2026,Steak,Fine Dining,South America,475,65.42,31074.5,35.53,4.3,1
+1/18/2026,Sandwich,Café,Europe,68,95,6460,33.49,4.4,1
+1/19/2026,Tacos,Fast Food,Europe,66,10.76,710.16,47.6,4.4,1
+1/20/2026,Roast Beef,Buffet,Africa,103,64.94,6688.82,37.91,3.3,0
+1/21/2026,Pasta,Buffet,South America,34,38.66,1314.44,57.96,4.9,1
+1/22/2026,Lobster,Fine Dining,Asia,81,81.66,6614.46,38.39,4.1,1
+1/23/2026,Tacos,Fast Food,Asia,241,58.28,14045.48,54.56,4,0
+1/24/2026,Pastry,Café,Asia,127,85.15,10814.05,59.25,4.6,1
+1/25/2026,Smoothie,Café,South America,370,27.99,10356.3,58.43,3.4,0
+1/26/2026,Coffee,Café,Asia,271,99.51,26967.21,48.47,5,1
+1/27/2026,Roast Beef,Buffet,Europe,158,48.6,7678.8,56.78,3.4,0
+1/28/2026,Dessert Platter,Buffet,Africa,393,6.24,2452.32,20.57,4.7,1
+1/29/2026,Steak,Fine Dining,Europe,78,38.73,3020.94,47.93,3.8,0
+1/30/2026,Burger,Fast Food,Africa,469,96.87,45432.03,35.71,4.7,1
+1/31/2026,Coffee,Café,North America,113,65.86,7442.18,46.66,3.3,0
+2/1/2026,Tacos,Fast Food,Asia,261,78.3,20436.3,39.96,3,0
+2/2/2026,Pizza,Fast Food,Europe,55,38.92,2140.6,57.05,3.5,0
+2/3/2026,Risotto,Fine Dining,Africa,488,26.1,12736.8,32.87,4.7,1
+2/4/2026,Smoothie,Café,Europe,297,45.73,13581.81,21.17,4,0
+2/5/2026,Dessert Platter,Buffet,Africa,192,16.26,3121.92,31.56,3.8,0
+2/6/2026,Roast Beef,Buffet,Africa,53,99.36,5266.08,21.8,4.5,1
+2/7/2026,Roast Beef,Buffet,Asia,342,42.28,14459.76,50.17,4.8,1
+2/8/2026,Steak,Fine Dining,Europe,378,59.83,22615.74,34.28,4.6,1
+2/9/2026,Dessert Platter,Buffet,Asia,368,58.59,21561.12,34.34,4.3,1
+2/10/2026,Tacos,Fast Food,North America,276,23.2,6403.2,56.73,3.2,0
+2/11/2026,Pizza,Fast Food,Europe,334,25.98,8677.32,21.56,3.1,0
+2/12/2026,Pasta,Buffet,Asia,373,69.56,25945.88,29,3.9,0
+2/13/2026,Lobster,Fine Dining,Asia,158,58.52,9246.16,37.1,3.7,0
+2/14/2026,Lobster,Fine Dining,Europe,207,45.86,9493.02,56.15,4.7,1
+2/15/2026,Pizza,Fast Food,South America,424,77.5,32860,52.93,4.8,1
+2/16/2026,Duck Confit,Fine Dining,Africa,135,24.42,3296.7,30.21,3.6,0
+2/17/2026,Pasta,Buffet,South America,122,8.12,990.64,45.44,3.7,0
+2/18/2026,Smoothie,Café,South America,440,48.7,21428,23.8,4.7,1
+2/19/2026,Roast Beef,Buffet,Europe,183,70.89,12972.87,50.84,4.3,1
+2/20/2026,Pizza,Fast Food,North America,309,88.21,27256.89,41.56,3.6,0
+2/21/2026,Coffee,Café,North America,384,8.57,3290.88,25.11,4.5,1
+2/22/2026,Steak,Fine Dining,Europe,268,10.83,2902.44,34.49,4.4,1
+2/23/2026,Coffee,Café,North America,410,24.34,9979.4,20.4,3.9,0
+2/24/2026,Dessert Platter,Buffet,North America,361,74.29,26818.69,58.67,3.4,0
+2/25/2026,Coffee,Café,Europe,188,85.6,16092.8,36.91,3.6,0
+2/26/2026,Tacos,Fast Food,North America,376,72.7,27335.2,52.67,3.4,0
+2/27/2026,Dessert Platter,Buffet,South America,393,43.55,17115.15,28.82,4.5,1
+2/28/2026,Tacos,Fast Food,North America,168,19.21,3227.28,35.23,3.8,0
+3/1/2026,Smoothie,Café,Europe,51,20.9,1065.9,51.23,4.2,1
+3/2/2026,Duck Confit,Fine Dining,North America,499,9.03,4505.97,30.61,4.2,1
+3/3/2026,Coffee,Café,Africa,172,17.34,2982.48,42.4,4.6,1
+3/4/2026,Steak,Fine Dining,Africa,236,21.35,5038.6,58.9,3.9,0
+3/5/2026,Dessert Platter,Buffet,Europe,123,22.12,2720.76,23.93,4.6,1
+3/6/2026,Pasta,Buffet,South America,145,37.74,5472.3,21.23,3.1,0
+3/7/2026,Risotto,Fine Dining,Europe,160,25.27,4043.2,46.61,3.3,0
+3/8/2026,Dessert Platter,Buffet,South America,82,77.65,6367.3,46.84,3.9,0
+3/9/2026,Salad,Buffet,North America,84,34.64,2909.76,39.3,4,0
+3/10/2026,Lobster,Fine Dining,North America,147,91.12,13394.64,20.64,4.6,1
+3/11/2026,Lobster,Fine Dining,North America,333,63.51,21148.83,53.73,3.2,0
+3/12/2026,Steak,Fine Dining,North America,334,52.6,17568.4,48.25,4.1,1
+3/13/2026,Steak,Fine Dining,Asia,358,45.81,16399.98,32.35,4,0
+3/14/2026,Salad,Buffet,Europe,259,81,20979,42.11,3.8,0
+3/15/2026,Pastry,Café,Africa,477,81.84,39037.68,47.09,4.3,1
+3/16/2026,Coffee,Café,Africa,395,82.56,32611.2,40.06,3.1,0
+3/17/2026,Burger,Fast Food,Africa,459,93.85,43077.15,54.03,5,1
+3/18/2026,Steak,Fine Dining,North America,229,28.51,6528.79,26.51,3.4,0
+3/19/2026,Lobster,Fine Dining,Europe,145,42.11,6105.95,27.66,3.8,0
+3/20/2026,Pizza,Fast Food,South America,24,74.61,1790.64,36.18,3.1,0
+3/21/2026,Lobster,Fine Dining,Asia,52,32.15,1671.8,37.31,4.4,1
+3/22/2026,Duck Confit,Fine Dining,Europe,398,10.38,4131.24,34.96,4.9,1
+3/23/2026,Pizza,Fast Food,Africa,103,68.79,7085.37,45.29,3.4,0
+3/24/2026,Tacos,Fast Food,Africa,329,62.1,20430.9,59.61,3.7,0
+3/25/2026,Duck Confit,Fine Dining,Europe,221,91.9,20309.9,20.46,3.9,0
+3/26/2026,Burger,Fast Food,North America,36,14.8,532.8,41.91,5,1
+3/27/2026,Tacos,Fast Food,North America,472,23.03,10870.16,43.29,3.4,0
+3/28/2026,Coffee,Café,North America,223,12.03,2682.69,44.22,4,0
+3/29/2026,Burger,Fast Food,Europe,227,64.92,14736.84,41.98,4.4,1
+3/30/2026,Pastry,Café,Asia,446,61.56,27455.76,26.88,4.9,1
+3/31/2026,Dessert Platter,Buffet,Asia,494,45.89,22669.66,47.83,3.9,0
+4/1/2026,Lobster,Fine Dining,Africa,433,65.96,28560.68,48.15,3.7,0
+4/2/2026,Lobster,Fine Dining,South America,285,47.82,13628.7,46.88,4.2,1
+4/3/2026,Coffee,Café,South America,78,61.78,4818.84,54.64,4.9,1
+4/4/2026,Lobster,Fine Dining,Asia,492,19.71,9697.32,57.79,4.5,1
+4/5/2026,Tacos,Fast Food,Asia,424,24.25,10282,43.5,4.4,1
+4/6/2026,Salad,Buffet,Asia,303,64.61,19576.83,35.42,4.9,1
+4/7/2026,Steak,Fine Dining,Europe,183,94.27,17251.41,28.82,4.5,1
+4/8/2026,Roast Beef,Buffet,South America,125,75.24,9405,28.59,4.3,1
+4/9/2026,Coffee,Café,Asia,389,75.57,29396.73,33.08,4.8,1
+4/10/2026,Roast Beef,Buffet,Asia,146,81.68,11925.28,54.45,4.6,1
+4/11/2026,Lobster,Fine Dining,Africa,430,5.86,2519.8,43.58,4.2,1
+4/12/2026,Pastry,Café,Asia,189,71.58,13528.62,28.16,4.3,1
+4/13/2026,Pasta,Buffet,North America,170,9.75,1657.5,56.46,3.1,0
+4/14/2026,Lobster,Fine Dining,Asia,385,30.73,11831.05,29.9,3.1,0
+4/15/2026,Tacos,Fast Food,South America,453,74.61,33798.33,44.27,4.3,1
+4/16/2026,Pasta,Buffet,Asia,113,95.39,10779.07,53.54,4.6,1
+4/17/2026,Risotto,Fine Dining,South America,183,93.61,17130.63,41.77,3.4,0
+4/18/2026,Salad,Buffet,North America,340,29.07,9883.8,59.51,3.6,0
+4/19/2026,Lobster,Fine Dining,Europe,92,24.59,2262.28,51.99,3.7,0
+4/20/2026,Pasta,Buffet,South America,372,90.06,33502.32,46.66,4.6,1
+4/21/2026,Tacos,Fast Food,Europe,277,64.87,17968.99,29.94,4.4,1
+4/22/2026,Coffee,Café,South America,439,55.83,24509.37,25.78,4.6,1
+4/23/2026,Sandwich,Café,Asia,373,52.51,19586.23,51.4,4.2,1
+4/24/2026,Risotto,Fine Dining,South America,279,61.07,17038.53,36.31,3.9,0
+4/25/2026,Fried Chicken,Fast Food,Africa,343,24.95,8557.85,31.24,4.4,1
+4/26/2026,Fried Chicken,Fast Food,South America,140,29.72,4160.8,26.38,3.3,0
+4/27/2026,Pastry,Café,Europe,221,94.54,20893.34,49.87,4.4,1
+4/28/2026,Pastry,Café,Africa,103,47.39,4881.17,52.23,3,0
+4/29/2026,Risotto,Fine Dining,Europe,463,47.11,21811.93,42.14,3.5,0
+4/30/2026,Coffee,Café,North America,338,12.28,4150.64,54.91,4.7,1
+5/1/2026,Pizza,Fast Food,South America,51,81.89,4176.39,51.45,4.3,1
+5/2/2026,Dessert Platter,Buffet,Africa,381,30.79,11730.99,29.27,3.6,0
+5/3/2026,Salad,Buffet,Europe,156,12.38,1931.28,53.15,3.7,0
+5/4/2026,Salad,Buffet,North America,280,69.31,19406.8,53.52,4.7,1
+5/5/2026,Pastry,Café,Africa,402,63,25326,26.41,4.3,1
+5/6/2026,Pizza,Fast Food,South America,179,70.93,12696.47,29.18,3.2,0
+5/7/2026,Pastry,Café,Europe,123,86.98,10698.54,41.28,4.6,1
+5/8/2026,Coffee,Café,South America,169,56.43,9536.67,33.81,3.8,0
+5/9/2026,Smoothie,Café,North America,157,65.29,10250.53,43.29,3.2,0
+5/10/2026,Salad,Buffet,North America,47,34.55,1623.85,26.68,3.5,0
+5/11/2026,Sandwich,Café,Asia,166,36.89,6123.74,49.98,4.1,1
+5/12/2026,Pizza,Fast Food,North America,156,44.5,6942,37.16,4.1,1
+5/13/2026,Burger,Fast Food,Europe,443,71.7,31763.1,26.87,4,0
+5/14/2026,Dessert Platter,Buffet,Africa,265,59.66,15809.9,20.89,4.9,1
+5/15/2026,Sandwich,Café,South America,452,52.09,23544.68,57.33,3.9,0
+5/16/2026,Dessert Platter,Buffet,Africa,301,53.67,16154.67,24.57,4.5,1
+5/17/2026,Pasta,Buffet,Europe,333,53.24,17728.92,36.77,3,0
+5/18/2026,Lobster,Fine Dining,Asia,190,11.56,2196.4,38.97,4.1,1
+5/19/2026,Fried Chicken,Fast Food,Asia,435,72.89,31707.15,55.26,4.5,1
+5/20/2026,Roast Beef,Buffet,Asia,139,76.5,10633.5,38.6,4.7,1
+5/21/2026,Pasta,Buffet,Africa,454,32.12,14582.48,41.26,4,0
+5/22/2026,Coffee,Café,Asia,469,43.43,20368.67,39.37,3,0
+5/23/2026,Tacos,Fast Food,Africa,76,81.34,6181.84,56.07,3.4,0
+5/24/2026,Fried Chicken,Fast Food,Europe,155,88.35,13694.25,35.58,4.1,1
+5/25/2026,Sandwich,Café,Africa,354,11.32,4007.28,45.93,3.1,0
+5/26/2026,Roast Beef,Buffet,South America,352,81.36,28638.72,37.34,5,1
+5/27/2026,Tacos,Fast Food,Asia,253,35.51,8984.03,28.8,3.7,0
+5/28/2026,Pastry,Café,North America,59,11.53,680.27,34.78,3.9,0
+5/29/2026,Dessert Platter,Buffet,Africa,141,38.24,5391.84,57.17,3.8,0
+5/30/2026,Steak,Fine Dining,Africa,275,50.98,14019.5,20.21,4.6,1
+5/31/2026,Pastry,Café,Africa,226,9.62,2174.12,43.24,3.9,0
+6/1/2026,Pastry,Café,Europe,376,54.5,20492,34.01,4.4,1
+6/2/2026,Duck Confit,Fine Dining,Africa,374,68.76,25716.24,44.82,4.5,1
+6/3/2026,Dessert Platter,Buffet,Europe,111,23.52,2610.72,55.62,4.5,1
+6/4/2026,Pizza,Fast Food,Europe,498,61.73,30741.54,46.17,4.8,1
+6/5/2026,Pasta,Buffet,North America,489,77.04,37672.56,32.28,3.8,0
+6/6/2026,Salad,Buffet,Europe,73,41.69,3043.37,43.54,3.4,0
+6/7/2026,Pastry,Café,South America,462,86.84,40120.08,54.75,4.4,1
+6/8/2026,Sandwich,Café,Asia,355,12.31,4370.05,47.85,3.8,0
+6/9/2026,Risotto,Fine Dining,Africa,298,67.65,20159.7,51.85,3.5,0
+6/10/2026,Salad,Buffet,Africa,258,65.49,16896.42,49.93,3.5,0
+6/11/2026,Risotto,Fine Dining,Asia,499,23.14,11546.86,47.79,3.4,0
+6/12/2026,Steak,Fine Dining,South America,410,30.14,12357.4,46.48,4.6,1
+6/13/2026,Duck Confit,Fine Dining,Europe,394,22.83,8995.02,23.54,4.4,1
+6/14/2026,Sandwich,Café,Asia,180,46.07,8292.6,21.25,3.5,0
+6/15/2026,Lobster,Fine Dining,South America,400,88.52,35408,29.74,4.1,1
+6/16/2026,Salad,Buffet,North America,321,68.35,21940.35,32.92,4.8,1
+6/17/2026,Lobster,Fine Dining,South America,251,74.94,18809.94,37.46,4.3,1
+6/18/2026,Dessert Platter,Buffet,Europe,283,28.66,8110.78,43.07,3.1,0
+6/19/2026,Pizza,Fast Food,South America,46,99.89,4594.94,33.07,4.5,1
+6/20/2026,Pizza,Fast Food,Africa,477,5.54,2642.58,38.63,4.1,1
+6/21/2026,Burger,Fast Food,South America,288,17.36,4999.68,20.9,3.7,0
+6/22/2026,Salad,Buffet,South America,310,6.5,2015,20.69,4.8,1
+6/23/2026,Pizza,Fast Food,Africa,435,17.6,7656,40.47,3,0
+6/24/2026,Salad,Buffet,South America,227,44.41,10081.07,36.09,3.8,0
+6/25/2026,Duck Confit,Fine Dining,South America,80,65.64,5251.2,49.32,4.4,1
+6/26/2026,Lobster,Fine Dining,South America,446,59.99,26755.54,42.78,4.7,1
+6/27/2026,Coffee,Café,South America,129,40.29,5197.41,44.74,4.3,1
+6/28/2026,Pasta,Buffet,Europe,168,98.21,16499.28,45.98,4.6,1
+6/29/2026,Dessert Platter,Buffet,Asia,428,52.88,22632.64,57.97,4.7,1
+6/30/2026,Roast Beef,Buffet,Europe,74,87.05,6441.7,24.4,4.9,1
+7/1/2026,Fried Chicken,Fast Food,Asia,362,70.63,25568.06,47.89,4.3,1
+7/2/2026,Lobster,Fine Dining,South America,340,65.41,22239.4,43.97,3.4,0
+7/3/2026,Pizza,Fast Food,South America,261,68.44,17862.84,53.49,3.3,0
+7/4/2026,Pasta,Buffet,Europe,436,62.92,27433.12,47.99,4.7,1
+7/5/2026,Duck Confit,Fine Dining,Europe,39,96.29,3755.31,41.44,4,0
+7/6/2026,Risotto,Fine Dining,Africa,32,19.6,627.2,42.9,3.6,0
+7/7/2026,Tacos,Fast Food,Asia,457,60.4,27602.8,43.71,3.7,0
+7/8/2026,Dessert Platter,Buffet,Asia,167,8.02,1339.34,36.93,3.2,0
+7/9/2026,Salad,Buffet,South America,359,88.69,31839.71,55.32,4.3,1
+7/10/2026,Steak,Fine Dining,North America,483,86.98,42011.34,55.44,3.4,0
+7/11/2026,Pastry,Café,South America,234,32.22,7539.48,52.11,5,1
+7/12/2026,Tacos,Fast Food,Europe,312,90.25,28158,44.91,4.9,1
+7/13/2026,Roast Beef,Buffet,Africa,226,85.5,19323,22.5,3.7,0
+7/14/2026,Duck Confit,Fine Dining,Europe,328,97.66,32032.48,52.68,4.7,1
+7/15/2026,Fried Chicken,Fast Food,Europe,432,13.08,5650.56,35.42,3.1,0
+7/16/2026,Salad,Buffet,South America,77,26.79,2062.83,38.76,3.5,0
+7/17/2026,Burger,Fast Food,Europe,290,18.99,5507.1,58.92,4.5,1
+7/18/2026,Steak,Fine Dining,North America,91,46.78,4256.98,31.13,4.6,1
+7/19/2026,Steak,Fine Dining,Africa,211,33.44,7055.84,29.3,3.3,0
+7/20/2026,Smoothie,Café,Africa,47,38.76,1821.72,46.96,3.1,0
+7/21/2026,Lobster,Fine Dining,Europe,301,81.86,24639.86,25.88,3.7,0
+7/22/2026,Burger,Fast Food,South America,402,30.78,12373.56,23.94,4.7,1
+7/23/2026,Coffee,Café,North America,495,63.64,31501.8,26.24,4,0
+7/24/2026,Tacos,Fast Food,North America,443,33.84,14991.12,32.47,3,0
+7/25/2026,Pastry,Café,Asia,465,88.16,40994.4,37.67,5,1
+7/26/2026,Steak,Fine Dining,South America,458,10.41,4767.78,36.74,3.9,0
+7/27/2026,Lobster,Fine Dining,Europe,195,56.99,11113.05,59.67,4.3,1
+7/28/2026,Pasta,Buffet,Asia,290,9.27,2688.3,25.05,4.1,1
+7/29/2026,Dessert Platter,Buffet,North America,412,94.34,38868.08,20.63,4,0
+7/30/2026,Duck Confit,Fine Dining,Asia,227,67.33,15283.91,42.38,4.4,1
+7/31/2026,Smoothie,Café,Europe,268,86.68,23230.24,36.27,3.7,0
+8/1/2026,Risotto,Fine Dining,Africa,206,77.43,15950.58,25.04,3.4,0
+8/2/2026,Coffee,Café,North America,248,53.46,13258.08,49.45,4,0
+8/3/2026,Pastry,Café,Asia,114,43.26,4931.64,58.81,4.9,1
+8/4/2026,Pasta,Buffet,Africa,179,31.54,5645.66,25.27,4.7,1
+8/5/2026,Pizza,Fast Food,Europe,241,86.15,20762.15,39.63,3.8,0
+8/6/2026,Lobster,Fine Dining,Africa,425,62.37,26507.25,43.06,4.1,1
+8/7/2026,Salad,Buffet,Europe,204,79.64,16246.56,30.11,4.9,1
+8/8/2026,Steak,Fine Dining,South America,206,37.06,7634.36,49.18,4.1,1
+8/9/2026,Tacos,Fast Food,North America,209,98.91,20672.19,21.01,3.5,0
+8/10/2026,Smoothie,Café,Africa,269,54.59,14684.71,43.56,4.5,1
+8/11/2026,Duck Confit,Fine Dining,Asia,146,62.03,9056.38,22.14,3.8,0
+8/12/2026,Risotto,Fine Dining,Africa,457,30.21,13805.97,42.17,3.4,0
+8/13/2026,Risotto,Fine Dining,Europe,347,92.47,32087.09,21.6,3.6,0
+8/14/2026,Pizza,Fast Food,Europe,334,27.62,9225.08,56.34,3.9,0
+8/15/2026,Steak,Fine Dining,North America,492,71.74,35296.08,44.61,4.5,1
+8/16/2026,Fried Chicken,Fast Food,Europe,378,93.84,35471.52,35.03,4.4,1
+8/17/2026,Duck Confit,Fine Dining,North America,288,69.07,19892.16,50.52,3.1,0
+8/18/2026,Fried Chicken,Fast Food,Asia,443,26.54,11757.22,46.8,3.9,0
+8/19/2026,Steak,Fine Dining,Africa,498,16.72,8326.56,45.05,3.6,0
+8/20/2026,Pastry,Café,Asia,327,93.2,30476.4,59.86,4.6,1
+8/21/2026,Risotto,Fine Dining,Asia,117,25.47,2979.99,33.44,3.9,0
+8/22/2026,Pizza,Fast Food,North America,481,91.92,44213.52,27.57,4.8,1
+8/23/2026,Smoothie,Café,Asia,340,63.02,21426.8,27.99,3.1,0
+8/24/2026,Coffee,Café,South America,190,66.89,12709.1,28.43,4.1,1
+8/25/2026,Salad,Buffet,South America,360,84.33,30358.8,57.09,3.7,0
+8/26/2026,Steak,Fine Dining,Europe,440,76.2,33528,37.24,3.2,0
+8/27/2026,Pasta,Buffet,Europe,390,37.78,14734.2,21.2,4.9,1
+8/28/2026,Roast Beef,Buffet,Africa,123,93.65,11518.95,30.62,4.2,1
+8/29/2026,Salad,Buffet,Europe,203,35.17,7139.51,53.92,4.9,1
+8/30/2026,Pizza,Fast Food,Africa,87,38.29,3331.23,56.52,3.7,0
+8/31/2026,Dessert Platter,Buffet,Africa,327,69.42,22700.34,41.72,3.7,0
+9/1/2026,Coffee,Café,Africa,102,34.63,3532.26,33.6,3.2,0
+9/2/2026,Burger,Fast Food,Europe,404,13.45,5433.8,59.67,4.1,1
+9/3/2026,Pasta,Buffet,North America,389,93.22,36262.58,22.47,3.2,0
+9/4/2026,Pasta,Buffet,Asia,95,30.93,2938.35,33.66,3.9,0
+9/5/2026,Tacos,Fast Food,Europe,86,28.43,2444.98,38.84,4.3,1
+9/6/2026,Salad,Buffet,Asia,423,76.62,32410.26,43.12,4.8,1
+9/7/2026,Tacos,Fast Food,North America,214,76.92,16460.88,22.22,3,0
+9/8/2026,Pastry,Café,North America,200,28.7,5740,48.68,4.7,1
+9/9/2026,Coffee,Café,Europe,159,91.37,14527.83,32.56,4.4,1
+9/10/2026,Coffee,Café,Asia,265,23.11,6124.15,27.39,3.7,0
+9/11/2026,Steak,Fine Dining,Asia,452,83.14,37579.28,26.93,4,0
+9/12/2026,Sandwich,Café,Europe,272,51.82,14095.04,32,4.2,1
+9/13/2026,Steak,Fine Dining,Africa,44,20.62,907.28,24.66,4.1,1
+9/14/2026,Fried Chicken,Fast Food,North America,382,37.68,14393.76,49.32,4.3,1
+9/15/2026,Pastry,Café,Asia,168,82.99,13942.32,42.66,4.3,1
+9/16/2026,Roast Beef,Buffet,Europe,261,58.26,15205.86,57.71,3.2,0
+9/17/2026,Salad,Buffet,Europe,80,79.1,6328,23.95,3.2,0
+9/18/2026,Lobster,Fine Dining,Africa,75,13.76,1032,43.4,3.5,0
+9/19/2026,Salad,Buffet,Africa,259,79.43,20572.37,47.99,4.2,1
+9/20/2026,Smoothie,Café,Europe,495,26.19,12964.05,54.92,4.6,1
+9/21/2026,Lobster,Fine Dining,Europe,397,80.39,31914.83,21.27,4.6,1
+9/22/2026,Duck Confit,Fine Dining,Asia,181,9.78,1770.18,22.11,4.4,1
+9/23/2026,Risotto,Fine Dining,South America,59,99,5841,42.98,3.3,0
+9/24/2026,Lobster,Fine Dining,Asia,445,83.24,37041.8,52.83,4,0
+9/25/2026,Burger,Fast Food,Africa,27,20.04,541.08,22.07,4.1,1
+9/26/2026,Pasta,Buffet,Europe,164,84.29,13823.56,34.33,4.8,1
+9/27/2026,Salad,Buffet,Africa,385,22.35,8604.75,25.58,4.2,1
+9/28/2026,Pasta,Buffet,South America,288,48.62,14002.56,32.13,4.9,1
+9/29/2026,Steak,Fine Dining,South America,216,93.71,20241.36,47.35,4.1,1
+9/30/2026,Fried Chicken,Fast Food,Africa,322,50.18,16157.96,36.31,3.3,0
+10/1/2026,Coffee,Café,Europe,165,36.55,6030.75,57.12,4.7,1
+10/2/2026,Salad,Buffet,Asia,394,53.67,21145.98,50.94,3.1,0
+10/3/2026,Duck Confit,Fine Dining,North America,438,38.69,16946.22,42.03,3.8,0
+10/4/2026,Sandwich,Café,Europe,379,35.37,13405.23,37.53,4.8,1
+10/5/2026,Lobster,Fine Dining,South America,84,47.19,3963.96,50,4.1,1
+10/6/2026,Roast Beef,Buffet,Asia,417,31.42,13102.14,28.68,3.6,0
+10/7/2026,Duck Confit,Fine Dining,Asia,206,7.77,1600.62,56.29,3.3,0
+10/8/2026,Lobster,Fine Dining,South America,303,54.24,16434.72,48.4,3.2,0
+10/9/2026,Roast Beef,Buffet,Europe,299,97.02,29008.98,30.49,3.6,0
+10/10/2026,Lobster,Fine Dining,Europe,90,93.76,8438.4,56.66,4.3,1
+10/11/2026,Dessert Platter,Buffet,North America,483,43.31,20918.73,50.1,4.1,1
+10/12/2026,Burger,Fast Food,Europe,392,45.7,17914.4,49.26,4.6,1
+10/13/2026,Fried Chicken,Fast Food,South America,170,84.13,14302.1,41.61,4.7,1
+10/14/2026,Coffee,Café,South America,23,77.97,1793.31,40.02,3.9,0
+10/15/2026,Smoothie,Café,Europe,443,57.01,25255.43,30.98,4.8,1
+10/16/2026,Risotto,Fine Dining,Asia,131,89.01,11660.31,42.38,4.7,1
+10/17/2026,Lobster,Fine Dining,Asia,420,71.19,29899.8,32.97,3.5,0
+10/18/2026,Burger,Fast Food,Europe,473,46.85,22160.05,25.3,3.8,0
+10/19/2026,Fried Chicken,Fast Food,North America,286,48.17,13776.62,51.21,5,1
+10/20/2026,Pizza,Fast Food,South America,106,48.67,5159.02,37.24,3.6,0
+10/21/2026,Lobster,Fine Dining,North America,298,11.24,3349.52,55.48,3.8,0
+10/22/2026,Pizza,Fast Food,Asia,234,44.63,10443.42,26.41,3.3,0
+10/23/2026,Pasta,Buffet,North America,93,90.31,8398.83,23.37,3.8,0
+10/24/2026,Lobster,Fine Dining,Europe,444,9.98,4431.12,26.38,3.7,0
+10/25/2026,Dessert Platter,Buffet,South America,118,27.32,3223.76,53.21,4.9,1
+10/26/2026,Tacos,Fast Food,Africa,467,31.59,14752.53,31.11,3.1,0
+10/27/2026,Tacos,Fast Food,Africa,350,44.9,15715,20.39,4.7,1
+10/28/2026,Dessert Platter,Buffet,Asia,365,94.94,34653.1,51.26,3.6,0
+10/29/2026,Roast Beef,Buffet,Africa,323,71.28,23023.44,34.56,4.1,1
+10/30/2026,Steak,Fine Dining,Africa,149,10.88,1621.12,41.41,4.1,1
+10/31/2026,Pizza,Fast Food,Africa,282,17.54,4946.28,40.53,3.4,0
+11/1/2026,Smoothie,Café,North America,160,84.07,13451.2,52.23,3.4,0
+11/2/2026,Pasta,Buffet,Asia,488,13.32,6500.16,23.6,3.4,0
+11/3/2026,Lobster,Fine Dining,Europe,368,64.51,23739.68,31.49,3.6,0
+11/4/2026,Fried Chicken,Fast Food,Asia,477,67.97,32421.69,54.83,4.5,1
+11/5/2026,Lobster,Fine Dining,Africa,214,51.02,10918.28,47.75,4.1,1
+11/6/2026,Risotto,Fine Dining,North America,40,81.52,3260.8,50.41,3.3,0
+11/7/2026,Pizza,Fast Food,Asia,300,30.48,9144,34.44,3.8,0
+11/8/2026,Steak,Fine Dining,North America,165,10.38,1712.7,21.39,3.8,0
+11/9/2026,Salad,Buffet,Africa,160,28.42,4547.2,59.04,3.7,0
+11/10/2026,Pastry,Café,Asia,455,34.63,15756.65,24.88,3.2,0
+11/11/2026,Salad,Buffet,South America,89,88.14,7844.46,51.62,3.3,0
+11/12/2026,Pizza,Fast Food,Asia,407,15.03,6117.21,21.81,4.3,1
+11/13/2026,Coffee,Café,Europe,184,12.79,2353.36,21.4,5,1
+11/14/2026,Salad,Buffet,North America,317,47.23,14971.91,40.18,3.2,0
+11/15/2026,Pizza,Fast Food,South America,403,77.36,31176.08,40.28,4.3,1
+11/16/2026,Smoothie,Café,North America,200,77.96,15592,37.37,3.9,0
+11/17/2026,Pastry,Café,North America,335,68.21,22850.35,40.03,4.3,1
+11/18/2026,Steak,Fine Dining,Africa,434,70.46,30579.64,52.93,4.1,1
+11/19/2026,Dessert Platter,Buffet,Europe,346,6.54,2262.84,52.74,3.1,0
+11/20/2026,Pizza,Fast Food,North America,478,99.24,47436.72,31.76,3.4,0
+11/21/2026,Smoothie,Café,Africa,218,29.04,6330.72,54.62,3.2,0
+11/22/2026,Pastry,Café,Africa,325,69.01,22428.25,53.88,3.6,0
+11/23/2026,Burger,Fast Food,North America,388,94.67,36731.96,50.63,3,0
+11/24/2026,Risotto,Fine Dining,Africa,49,40.92,2005.08,25.74,3,0
+11/25/2026,Sandwich,Café,Europe,463,94.59,43795.17,32.95,4.3,1
+11/26/2026,Steak,Fine Dining,North America,322,10.69,3442.18,25.24,4.2,1
+11/27/2026,Pastry,Café,Asia,382,15.78,6027.96,59.88,3.4,0
+11/28/2026,Steak,Fine Dining,Europe,341,44.08,15031.28,25.06,3.1,0
+11/29/2026,Risotto,Fine Dining,Africa,371,81.64,30288.44,53.68,4,0
+11/30/2026,Steak,Fine Dining,Africa,340,68.92,23432.8,48.97,4,0
+12/1/2026,Risotto,Fine Dining,Africa,76,96.7,7349.2,22.02,4.8,1
+12/2/2026,Lobster,Fine Dining,North America,359,58.57,21026.63,40.01,3.1,0
+12/3/2026,Coffee,Café,Europe,376,62.09,23345.84,33.64,4.8,1
+12/4/2026,Pizza,Fast Food,South America,169,18.61,3145.09,48.59,3.6,0
+12/5/2026,Burger,Fast Food,Europe,146,71.29,10408.34,56.01,4.6,1
+12/6/2026,Steak,Fine Dining,Africa,167,94.86,15841.62,31.83,3,0
+12/7/2026,Pasta,Buffet,South America,419,25.7,10768.3,46.47,4.3,1
+12/8/2026,Pizza,Fast Food,South America,498,9.03,4496.94,47.39,4.8,1
+12/9/2026,Coffee,Café,Asia,161,17.1,2753.1,25.05,4.6,1
+12/10/2026,Tacos,Fast Food,North America,329,92.25,30350.25,45.99,3.2,0
+12/11/2026,Dessert Platter,Buffet,North America,123,32.38,3982.74,31.95,4.8,1
+12/12/2026,Burger,Fast Food,Europe,306,35.66,10911.96,42.17,3.3,0
+12/13/2026,Tacos,Fast Food,Africa,490,82.45,40400.5,55.78,4.6,1
+12/14/2026,Roast Beef,Buffet,Asia,220,57.55,12661,52.49,3.8,0
+12/15/2026,Dessert Platter,Buffet,Asia,238,27.83,6623.54,23.8,3.6,0
+12/16/2026,Steak,Fine Dining,North America,115,21.81,2508.15,59.49,3.9,0
+12/17/2026,Risotto,Fine Dining,Europe,237,11.25,2666.25,55.65,3.9,0
+12/18/2026,Smoothie,Café,North America,456,34.05,15526.8,36.11,4.3,1
+12/19/2026,Pastry,Café,Asia,27,34.95,943.65,25.33,4.3,1
+12/20/2026,Pastry,Café,South America,216,59.96,12951.36,47.74,4.4,1
+12/21/2026,Smoothie,Café,South America,186,87.92,16353.12,40,4.5,1
+12/22/2026,Pasta,Buffet,Asia,190,22.73,4318.7,21.03,3.6,0
+12/23/2026,Sandwich,Café,Europe,130,63.63,8271.9,54,3.4,0
+12/24/2026,Lobster,Fine Dining,North America,317,54.74,17352.58,31.29,3.6,0
+12/25/2026,Risotto,Fine Dining,Asia,431,78.29,33742.99,46.08,4.7,1
+12/26/2026,Burger,Fast Food,Asia,226,56.71,12816.46,29.35,4.3,1
+12/27/2026,Tacos,Fast Food,Asia,313,54.71,17124.23,30.87,3.8,0
+12/28/2026,Smoothie,Café,South America,388,63.3,24560.4,55.92,4.6,1
+12/29/2026,Pasta,Buffet,North America,393,89.9,35330.7,22.99,4.8,1
+12/30/2026,Risotto,Fine Dining,Europe,428,71.54,30619.12,50.82,3.7,0
+12/31/2026,Pastry,Café,South America,136,55.32,7523.52,49.3,4.8,1
+1/1/2027,Tacos,Fast Food,North America,108,84.15,9088.2,32.12,4.9,1
+1/2/2027,Duck Confit,Fine Dining,Europe,94,93.41,8780.54,47.04,3.6,0
+1/3/2027,Duck Confit,Fine Dining,Africa,457,57.29,26181.53,51.6,3.6,0
+1/4/2027,Steak,Fine Dining,Europe,386,37.83,14602.38,52.63,3.9,0
+1/5/2027,Smoothie,Café,Africa,183,20.77,3800.91,22.44,4,0
